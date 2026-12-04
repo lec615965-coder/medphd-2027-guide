@@ -1,5 +1,19 @@
 [
   {
+    "id": "fudan-2027-doctoral-registration-prenotice",
+    "sourceId": "fudan-shmc",
+    "title": "关于2027年博士生招生报名的预通知",
+    "summary": "复旦大学普通招考博士预计 2026 年 12 月 10 日起报名、2027 年 1 月 20 日截止；各招生单位具体时间以报考服务系统为准，章程、目录和院系申请-考核办法将陆续发布。",
+    "publishedAt": "2026-11-26",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士普通招考报名预通知",
+    "url": "https://gsao.fudan.edu.cn/3e/79/c15014a802425/page.htm"
+  },
+  {
     "id": "auto-source-update-njmu",
     "sourceId": "njmu",
     "title": "南京医科大学官方招生来源检测到页面变化",
@@ -611,19 +625,6 @@
     "url": "https://graduate.pumc.edu.cn/zsw/info/1004/2305.htm"
   },
   {
-    "id": "pumch-2027-medical-doctor-pilot-registration-tips",
-    "sourceId": "pumch",
-    "title": "“临床医学专业培养模式改革试点班”博士网上报名提示",
-    "summary": "协和医班（博士）网报时间为2026年11月10日10:00至12月10日10:00；提示明确了院系、专业、方向及意向导师的填报选项。",
-    "publishedAt": "2026-11-06",
-    "degreeType": "专业博士",
-    "degreeTypes": [
-      "专业博士"
-    ],
-    "field": "协和医班网上报名提示",
-    "url": "https://graduate.pumc.edu.cn/zsw/info/1004/2308.htm"
-  },
-  {
     "id": "jlu-basic-medicine-2027-application-assessment",
     "sourceId": "jlu-bq",
     "title": "吉林大学基础医学院2027年博士研究生招生实施细则",
@@ -649,19 +650,6 @@
     ],
     "field": "护理学申请-考核",
     "url": "https://www.fjmu.edu.cn/hlxy/2026/1106/c8038a221244/page.htm"
-  },
-  {
-    "id": "pumch-2027-medical-doctor-pilot",
-    "sourceId": "pumch",
-    "title": "北京协和医学院2027年临床医学专业培养模式改革试点班招生简章",
-    "summary": "协和医班（博士）招收符合条件的非医学本科毕业生，专业代码 105100，计划 25 人；2026 年 11 月 10 日 10:00 至 12 月 10 日 10:00 网报。",
-    "publishedAt": "2026-11-05",
-    "degreeType": "专业博士",
-    "degreeTypes": [
-      "专业博士"
-    ],
-    "field": "临床医学申请-考核",
-    "url": "https://graduate.pumc.edu.cn/zsw/info/1004/2303.htm"
   },
   {
     "id": "whu-2027-phd-unit-rules",
