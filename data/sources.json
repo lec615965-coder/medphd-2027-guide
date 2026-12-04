@@ -15,7 +15,7 @@
     ],
     "status": "2027 网报提示已发布",
     "featured": {
-      "scope": "以下为北京协和医学院发布的 2027 年“申请-考核”博士研究生信息，适用于全日制学术学位博士和专业学位博士；另有面向符合特定本科背景申请人的协和医班（博士）专业学位项目。学校已发布两类项目的网上报名操作提示。",
+      "scope": "北京协和医学院已发布 2027 年普通招考“申请-考核”博士招生简章、目录及网报提示，覆盖全日制学术学位和专业学位博士。本卡片只展示普通申请-考核信息，不包含面向本科毕业生的协和医班。",
       "links": [
         {
           "type": "招生通知",
@@ -31,16 +31,6 @@
           "type": "招生目录",
           "label": "2027 博士专业目录及导师",
           "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2302.htm"
-        },
-        {
-          "type": "专项招生",
-          "label": "2027 协和医班（博士）招生简章",
-          "url": "https://graduate.pumc.edu.cn/zsw/info/1004/2303.htm"
-        },
-        {
-          "type": "网报提示",
-          "label": "协和医班（博士）网上报名提示",
-          "url": "https://graduate.pumc.edu.cn/zsw/info/1004/2308.htm"
         },
         {
           "type": "报名系统",
@@ -59,10 +49,16 @@
         },
         {
           "label": "四六级要求",
-          "value": "常规申请-考核 CET-6 ≥ 425；协和医班（博士）要求 CET-6 ≥ 550 或简章列明的其他英语成绩"
+          "value": "CET-6 ≥ 425，或符合招生简章列明的其他英语成绩；有效证明须在报名截止前提交"
         }
-      ]
-    }
+      ],
+      "materialSubmission": {
+        "format": "仅电子版",
+        "paperDeadline": "不接收纸质版",
+        "note": "报名、缴费和材料上传均须于 2026 年 12 月 10 日 10:00 前完成"
+      }
+    },
+    "mentorUrl": "https://yzbss.pumc.edu.cn/"
   },
   {
     "id": "bjmu",
@@ -179,8 +175,8 @@
     "name": "复旦大学上海医学院",
     "shortName": "复旦上医",
     "region": "上海",
-    "sourceType": "院校官网",
-    "url": "https://shmc.fudan.edu.cn/",
+    "sourceType": "研究生招生网",
+    "url": "https://gsao.fudan.edu.cn/15005/list.htm",
     "degreeTypes": [
       "学术博士",
       "专业博士"
@@ -188,7 +184,43 @@
     "fields": [
       "医学博士"
     ],
-    "status": "已登记"
+    "status": "2027 博士报名预通知已发布",
+    "mentorUrl": "https://supervisor.fudan.edu.cn/",
+    "featured": {
+      "entryHeading": "2027 年普通招考预通知",
+      "scope": "复旦大学 2026 年 11 月 26 日发布校级预通知，普通招考预计于 12 月 10 日开放报名、2027 年 1 月 20 日截止。医学相关院系的申请-考核办法、专业目录及材料要求仍待公布；本站不收录预通知中提及的硕博连读项目。",
+      "links": [
+        {
+          "type": "报名预告",
+          "label": "2027 年博士生招生报名预通知",
+          "url": "https://gsao.fudan.edu.cn/3e/79/c15014a802425/page.htm"
+        },
+        {
+          "type": "官方栏目",
+          "label": "复旦大学博士招生信息",
+          "url": "https://gsao.fudan.edu.cn/15005/list.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "预计报名时间",
+          "value": "2026 年 12 月 10 日起—2027 年 1 月 20 日止；各招生单位具体起止时间以报考服务系统为准，若调整以学校后续通知为准"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "2027 年招生章程和医学相关院系申请-考核办法尚未发布，暂不能确定"
+        },
+        {
+          "label": "四六级要求",
+          "value": "2027 年招生章程和医学相关院系申请-考核办法尚未发布，暂不能确定"
+        }
+      ],
+      "materialSubmission": {
+        "format": "待院系办法公布",
+        "paperDeadline": "待公布",
+        "note": "预通知尚未规定医学相关院系的材料提交方式"
+      }
+    }
   },
   {
     "id": "shsmu",
