@@ -1,5 +1,47 @@
 [
   {
+    "id": "fudan-2027-doctoral-charter",
+    "sourceId": "fudan-shmc",
+    "title": "复旦大学2027年招收攻读博士学位研究生章程",
+    "summary": "学校发布 2027 年博士招生章程；医学相关院系申请-考核条件和材料要求按对应院系办法核对。",
+    "publishedAt": "2026-12-09",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生章程",
+    "url": "https://gsao.fudan.edu.cn/48/85/c15015a804997/page.htm"
+  },
+  {
+    "id": "fudan-2027-online-registration-guide",
+    "sourceId": "fudan-shmc",
+    "title": "复旦大学2027年博士研究生招生网上报名须知",
+    "summary": "上海医学院各招生单位报名为 2026 年 12 月 25 日 10:00 至 2027 年 1 月 31 日 17:00；以报考服务系统的单位时间为准。",
+    "publishedAt": "2026-12-09",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士网上报名",
+    "url": "https://gsao.fudan.edu.cn/48/80/c15014a804992/page.htm"
+  },
+  {
+    "id": "csu-2027-doctoral-charter-registration",
+    "sourceId": "csu-xy",
+    "title": "关于公布中南大学2027年博士研究生招生章程及报考注意事项的公告",
+    "summary": "申请考核第一批网报为 2026 年 12 月 10 日 09:00 至 12 月 30 日 17:00；申请材料于 2027 年 1 月 6 日前交报考二级单位。",
+    "publishedAt": "2026-12-08",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生章程",
+    "url": "https://yz.csu.edu.cn/info/1012/1559.htm"
+  },
+  {
     "id": "auto-source-update-nankai-med",
     "sourceId": "nankai-med",
     "title": "南开大学医学院官方招生来源检测到页面变化",
