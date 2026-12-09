@@ -1,5 +1,33 @@
 [
   {
+    "id": "sdu-2027-doctoral-charter",
+    "sourceId": "sdu-qilu",
+    "title": "山东大学2027年博士研究生招生章程",
+    "summary": "申请-考核报名预计安排在 2026 年 12 月或 2027 年 4 月；具体日期与医学招生单位要求另行公布。",
+    "publishedAt": "2026-12-03",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生章程",
+    "url": "https://www.yz.sdu.edu.cn/info/1022/1508.htm"
+  },
+  {
+    "id": "sdu-2027-doctoral-directory",
+    "sourceId": "sdu-qilu",
+    "title": "山东大学2027年博士研究生招生专业目录",
+    "summary": "公布 2027 年博士招生专业目录；医学相关专业、导师及招生单位要求请查阅官方目录。",
+    "publishedAt": "2026-12-01",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生目录",
+    "url": "https://www.yz.sdu.edu.cn/info/1011/1503.htm"
+  },
+  {
     "id": "fudan-2027-doctoral-charter",
     "sourceId": "fudan-shmc",
     "title": "复旦大学2027年招收攻读博士学位研究生章程",
