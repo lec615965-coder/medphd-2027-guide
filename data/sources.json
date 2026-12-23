@@ -1,46 +1,1911 @@
 [
-  {"id":"pumch","name":"北京协和医学院","shortName":"协和","region":"北京","sourceType":"研究生招生网","url":"https://graduate.pumc.edu.cn/zsw/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 网报提示已发布","featured":{"scope":"北京协和医学院已发布 2027 年普通招考“申请-考核”博士招生简章、目录及网报提示，覆盖全日制学术学位和专业学位博士。本卡片只展示普通申请-考核信息，不包含面向本科毕业生的协和医班。","links":[{"type":"招生通知","label":"2027 申请-考核博士招生简章","url":"https://graduate.pumc.edu.cn/zsw/info/1004/2300.htm"},{"type":"网报提示","label":"申请-考核博士网上报名提示","url":"https://graduate.pumc.edu.cn/zsw/info/1004/2305.htm"},{"type":"招生目录","label":"2027 博士专业目录及导师","url":"https://graduate.pumc.edu.cn/zsw/info/1013/2302.htm"},{"type":"报名系统","label":"2027 博士网报入口","url":"https://graduate.pumc.edu.cn/zsw/"}],"requirements":[{"label":"报名时间","value":"2026 年 11 月 10 日 10:00—12 月 10 日 10:00"},{"label":"论文发表要求","value":"未设明示最低篇数或影响因子门槛；须提交代表性学术成果，含发表或录用论文清单及全文"},{"label":"四六级要求","value":"CET-6 ≥ 425，或符合招生简章列明的其他英语成绩；有效证明须在报名截止前提交"}],"materialSubmission":{"format":"仅电子版","paperDeadline":"不接收纸质版","note":"报名、缴费和材料上传均须于 2026 年 12 月 10 日 10:00 前完成"}},"mentorUrl":"https://yzbss.pumc.edu.cn/"},
-  {"id":"bjmu","name":"北京大学医学部","shortName":"北医","region":"北京","sourceType":"研究生招生网","url":"https://yjsy.bjmu.edu.cn/zslq/zsjzjml/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 申请-考核已核验","featured":{"scope":"以下为北京大学医学部已发布的 2027 年博士“申请-考核”信息，覆盖学术、专业学位博士。各招生单位的材料寄送、附加条件和考核安排以本单位细则为准。","links":[{"type":"招生通知","label":"2027 博士招生简章","url":"https://yjsy.bjmu.edu.cn/zslq/zsjzjml/d185d6a41b344c7b9f22e538c4cf086f.htm"},{"type":"院系细则","label":"2027 各招生单位申请-考核细则汇总","url":"https://yjsy.bjmu.edu.cn/zslq/zsjzjml/6ae01b5460df4a328824cb6eb57e8586.htm"},{"type":"招生目录","label":"2027 博士专业目录","url":"https://yjsy.bjmu.edu.cn/docs/2026-10/978ba00aff384aaab67657f9e435b0e2.pdf"},{"type":"报名系统","label":"2027 博士网报入口","url":"https://admission.pku.edu.cn/applications/"}],"requirements":[{"label":"报名时间","value":"2026 年 10 月 26 日 09:00—12 月 25 日 17:00"},{"label":"论文发表要求","value":"须提交硕士论文、已发表学术论文及原创成果等材料；校级简章未设统一最低篇数或影响因子门槛"},{"label":"四六级要求","value":"CET-6 ≥ 440；也认可简章列明的其他英语成绩，部分同等学力情形另有规定"}]}},
-  {"id":"tsinghua-med","name":"清华大学医学院","shortName":"清华医学院","region":"北京","sourceType":"研究生招生网","url":"https://yz.tsinghua.edu.cn/zsxx/bszs/jzml.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 医学博士简章已核验","featured":{"scope":"本卡已核验清华大学基础医学院的 2027 年普通招考（申请-考核）信息，以及临床医学院卓越医师（非全日制）专业博士项目。临床、药学和生物医学工程等其他医学相关院系仍须分别以其招生简章为准。","links":[{"type":"招生通知","label":"2027 基础医学院博士简章","url":"https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/7f884a26-228c-41d2-92ea-d447646dd364?yxsdm=501"},{"type":"专项招生","label":"2027 卓越医师（非全日制）专业博士简章","url":"https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/a81f81ab-4e82-4848-96fb-cb6e515952d0"},{"type":"招生目录","label":"2027 博士招生简章目录","url":"https://yz.tsinghua.edu.cn/zsxx/bszs/jzml.htm"},{"type":"报名系统","label":"2027 博士申请服务系统","url":"https://yzbm.tsinghua.edu.cn/"}],"requirements":[{"label":"报名时间","value":"基础医学院普通招考冬季批次：2026 年 11 月 1 日 10:00—11 月 30 日 15:00；卓越医师项目：11 月 1 日 12:00—12 月 31 日 16:00"},{"label":"论文发表要求","value":"基础医学院按要求提交已发表论文、出版物或学术成果证明（如有）；未列普通招考统一最低篇数门槛"},{"label":"英语要求","value":"基础医学院认可 CET-4 ≥ 500 或 CET-6 ≥ 470 等证明；卓越医师项目须最迟于入学前通过全国医学博士外语统一考试"}]}},
-  {"id":"fudan-shmc","name":"复旦大学上海医学院","shortName":"复旦上医","region":"上海","sourceType":"研究生招生网","url":"https://gsao.fudan.edu.cn/15005/list.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 章程及上医网报时间已发布","mentorUrl":"https://supervisor.fudan.edu.cn/","featured":{"entryHeading":"2027 年上医普通招考入口","scope":"复旦大学已发布 2027 年博士招生章程、网报须知和持续更新的院系申请-考核办法。上海医学院各招生单位的报名时段单独安排；基础医学院、公共卫生学院、临床医学院等具体条件与材料以对应院系办法及报考系统为准，不纳入直博或硕博连读。","links":[{"type":"招生章程","label":"2027 博士研究生招生章程","url":"https://gsao.fudan.edu.cn/48/85/c15015a804997/page.htm"},{"type":"网报须知","label":"2027 博士研究生网上报名须知","url":"https://gsao.fudan.edu.cn/48/80/c15014a804992/page.htm"},{"type":"院系细则","label":"2027 各院系申请-考核办法（持续更新）","url":"https://gsao.fudan.edu.cn/20/82/c15015a794754/page.htm"},{"type":"报名系统","label":"复旦研究生报考服务系统入口","url":"https://gsao.fudan.edu.cn/"}],"requirements":[{"label":"报名时间","value":"上海医学院各招生单位：2026 年 12 月 25 日 10:00—2027 年 1 月 31 日 17:00；具体起止时间及调整以报考服务系统为准"},{"label":"论文发表要求","value":"按所报医学招生单位 2027 年申请-考核办法核对；校级网报须知未列统一最低篇数"},{"label":"四六级要求","value":"按所报医学招生单位 2027 年申请-考核办法核对；校级网报须知未列统一分数线"}],"materialSubmission":{"format":"网报上传电子材料；院系另行要求以细则为准","paperDeadline":"待对应院系明确","note":"专家推荐信由推荐人收到系统邮件后 10 日内提交"}}},
-  {"id":"shsmu","name":"上海交通大学医学院","shortName":"上交医学院","region":"上海","sourceType":"医学院研究生院","url":"https://www.shsmu.edu.cn/yjsy/zsgz1/zssy/bszs.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 博士申请-考核简章已核验","mentorUrl":"https://daoshi.shsmu.edu.cn/dsxxgl/dsfc/yxlist","featured":{"scope":"已核验医学院 2027 年博士研究生招生简章中的申请-考核部分，覆盖医学学术与专业学位博士；本卡不含直博、硕博连读或海南专项。","links":[{"type":"招生简章","label":"2027 博士研究生招生简章","url":"https://www.shsmu.edu.cn/yjsy/info/1052/8210.htm"},{"type":"招生目录","label":"2027 博士招生目录（简章附件）","url":"https://www.shsmu.edu.cn/yjsy/info/1052/8210.htm"},{"type":"报名系统","label":"2027 博士网报入口","url":"https://yzb.sjtu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"申请-考核：2026 年 11 月 18 日—12 月 15 日 17:00；后续新增计划另行公告"},{"label":"论文发表要求","value":"提交第一作者论文、专利等科研成果证明；简章未设统一最低发表篇数"},{"label":"四六级要求","value":"CET-6 ≥ 425，或符合简章列明的 TOEFL、IELTS、GRE、英语授课学位等条件"}],"materialSubmission":{"format":"电子版；复试需提交纸质材料","paperDeadline":"复试时提交，日期另行通知","note":"网报上传 PDF；复试提交报考登记表及已上传材料"}}},
-  {"id":"zju-med","name":"浙江大学医学院","shortName":"浙医","region":"浙江","sourceType":"医学院研究生教育","url":"http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/pagem.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 普通招考已核验","featured":{"scope":"以下仅摘录浙江大学医学院 2027 年普通招考（申请-考核）信息，不展示直博或硕博连读安排。覆盖医学院二级招生单位的学术及专业学位博士；具体方向、导师及计划以官方导师一览表、报名系统和后续通知为准。","links":[{"type":"招生通知","label":"2027 医学院博士招生简章","url":"http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/pagem.htm"},{"type":"招生目录","label":"2027 博士导师一览表","url":"https://cmmgeo.zju.edu.cn/dszg/open/dszgZggs"},{"type":"报名系统","label":"2027 浙江大学博士报名系统","url":"https://yjsy.zju.edu.cn/zs/"}],"requirements":[{"label":"报名时间","value":"普通招考第一批：2026 年 10 月 20 日 09:00—11 月 20 日 20:00；第二批拟于 2027 年 4 月上旬开展，仅限非全日制公共卫生专业学位博士"},{"label":"论文发表要求","value":"原则上须有 1 篇已发表或录用的高质量学术论文（2022 年至报名截止日有效）；科研潜力突出者可按规定申请破格"},{"label":"四六级要求","value":"CET-6 ≥ 480；亦认可 TEM-8、IELTS、TOEFL 等成绩。经审核可放宽至 CET-6 460，基础学科普通招考博士最低可放宽至 426"}]}},
-  {"id":"hust-tj","name":"华中科技大学同济医学院","shortName":"同济医学院","region":"湖北","sourceType":"院校官网","url":"https://tjm.hust.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"whu-med","name":"武汉大学医学部","shortName":"武大医学部","region":"湖北","sourceType":"研究生院","url":"https://gs.whu.edu.cn/zsgz/bszs/a2027n.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 普通招考已发布","featured":{"scope":"武汉大学研究生院已发布 2027 年博士招生章程、普通招考报名公告、各培养单位普通招考实施细则及招生目录。医学相关培养单位包括泰康医学院（基础医学院）、第一临床学院、第二临床学院、口腔医学院、公共卫生学院、药学院和护理学院；具体专业与资格以培养单位细则为准。","links":[{"type":"招生章程","label":"2027 年博士研究生招生章程","url":"https://wdyz.whu.edu.cn/info/1008/8153.htm"},{"type":"招生目录","label":"2027 年博士招生目录（含医学单位）","url":"https://gs.whu.edu.cn/zsgz/bszs/a2027n.htm"},{"type":"培养单位细则","label":"2027 年普通招考实施细则","url":"https://wdyz.whu.edu.cn/info/1031/8183.htm"},{"type":"报名系统","label":"武汉大学研究生报考服务系统","url":"http://yz.whu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"2026 年 10 月 27 日 09:00 至 11 月 25 日 17:00；普通招考仅此一批，逾期不再受理"},{"label":"报名与材料","value":"须完成网上缴费方视为报名成功；上传学位学历、研究计划、成绩单、成果与外语证明等材料。临床医学专博须提供住培合格证，口腔医学专博须提供口腔类别医师资格证"},{"label":"外语考试","value":"非专项计划且不符合外语免试条件的普通招考考生须在报名期内报名；学校外语水平考试暂定于 2026 年 12 月 20 日举行"},{"label":"导师选择","value":"2027 年普通招考实行申请－考核制，不区分导师报考；拟录取后按师生双向选择确定导师"}],"materialSubmission":{"format":"电子版（系统上传）","paperDeadline":"官方未说明","note":"上传学历学位、研究计划、成绩单、成果及外语证明等"}}},
-  {"id":"csu-xy","name":"中南大学湘雅医学院","shortName":"湘雅","region":"湖南","sourceType":"研究生招生网","url":"https://yz.csu.edu.cn/bszs.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 博士章程及第一批报名已发布","featured":{"entryHeading":"2027 年普通招考入口","scope":"中南大学 2027 年博士招生章程及报考注意事项已发布。普通申请考核第一批在 2026 年 12 月报名，第二批预计 2027 年 3—5 月，具体安排另行公告。医学培养单位的专业、导师和附加条件以招生目录及院系通知为准；先前湘雅基础医学院博导资格拟推荐公示仅作导师线索。","links":[{"type":"招生章程","label":"2027 博士章程及报考注意事项","url":"https://yz.csu.edu.cn/info/1012/1559.htm"},{"type":"招生目录","label":"中南大学博士招生目录入口","url":"https://yzzyml.csu.edu.cn/"},{"type":"报名系统","label":"2027 博士网上报名系统","url":"https://yz.chsi.com.cn/bsbm/"},{"type":"导师资格","label":"湘雅基础医学院 2027 博导资格拟推荐名单","url":"https://jcyxy.csu.edu.cn/info/1035/7471.htm"}],"requirements":[{"label":"报名时间","value":"第一批：2026 年 12 月 10 日 09:00—12 月 30 日 17:00；第二批预计 2027 年 3—5 月，具体时间另行通知"},{"label":"论文发表要求","value":"报考公告要求提交高水平论文及检索情况等业绩材料；具体评价条件按招生章程及报考单位要求核对"},{"label":"四六级要求","value":"提交英语四、六级证书或其他外语水平考试成绩证明；具体分数条件按招生章程及报考单位要求核对"}],"materialSubmission":{"format":"网报上传电子附件；另向二级单位提交申请材料","paperDeadline":"2027 年 1 月 6 日前交报考单位","note":"报考单位的收件方式请向该单位核实；网报缴费及信息确认截至 2026 年 12 月 30 日 17:00"}}},
-  {"id":"scu-wc","name":"四川大学华西医学中心","shortName":"华西","region":"四川","sourceType":"研究生招生网及华西院系官网","url":"https://yz.scu.edu.cn/","mentorUrl":"https://yjs.cd120.com/channels/353.html","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 章程及华西院系普通招考细则已发布","featured":{"entryHeading":"2027 年普通招考入口","scope":"四川大学 2027 年普通招考采用申请－考核制。此卡的论文、外语及电子材料细节来自华西临床医学院与医学前沿科学中心 2027 年简章；其他华西招生院系须分别核对本单位细则和专业目录，不含直博、硕博连读。","links":[{"type":"招生章程","label":"四川大学 2027 博士招生章程","url":"https://yz.scu.edu.cn/zsxx/Details/5e211015-7f53-4c99-8f20-12c117723a24"},{"type":"院系细则","label":"华西临床医学院 2027 普通招考简章","url":"https://it.wchscu.cn/preview/285/412/8422"},{"type":"院系细则","label":"医学前沿科学中心 2027 普通招考简章","url":"https://it.wchscu.cn/preview/285/412/8419"},{"type":"招生目录","label":"四川大学博士专业目录及导师查询","url":"https://yz.scu.edu.cn/bszyml/"},{"type":"报名系统","label":"研招网博士报名信息采集系统","url":"https://yz.chsi.com.cn/bsbm/"},{"type":"材料系统","label":"华西临床／医学前沿电子材料系统","url":"https://stu.wchscu.cn/gsapp/sys/yjszsrzfwapp/bszs/user/login.do"}],"requirements":[{"label":"报名时间","value":"普通招考网上报名及缴费：2026 年 11 月 20 日 09:00—12 月 10 日 22:00"},{"label":"论文发表要求","value":"华西临床：2024 年起见刊，学博须第一作者发表相关国际英文医学期刊论文 ≥1 篇；专博可为相关国际英文或国内重要医学期刊论文 ≥1 篇。医学前沿中心亦要求近 3 年相关第一作者论文，专项及共同第一作者认定见院系原文。"},{"label":"英语要求","value":"华西临床：CET-4 ≥425，或 TOEFL ≥80、IELTS ≥5.5；医学前沿中心：CET-6 ≥425，或 TOEFL ≥80、IELTS ≥5.5 等，按各院系简章执行。"},{"label":"材料提交","value":"华西临床报名阶段仅交电子版，2026 年 11 月 24 日—12 月 15 日上传；医学前沿中心 11 月 25 日—12 月 15 日上传。纸质原件保管至拟录取后按通知寄送，纸质截止时间尚未公布。"}],"materialSubmission":{"format":"电子版（报名阶段）","paperDeadline":"拟录取后另行通知","note":"华西临床电子材料 12 月 15 日截止；医学前沿中心同日截止。纸质原件拟录取后按通知寄送；其他院系以各自细则为准。"}}},
-  {"id":"sysu-zssom","name":"中山大学中山医学院","shortName":"中山医","region":"广东","sourceType":"学院官网","url":"https://zssom.sysu.edu.cn/admission","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 博士简章、目录及导师计划已发布","featured":{"entryHeading":"2027 年申请－考核入口","scope":"中山大学已发布 2027 年博士研究生招生简章和学科专业目录；中山医学院（广州）此前已发布博士研究生导师招生计划。普通招考实行“申请－考核”程序，医学相关专业、导师计划、材料与附加条件仍须以招生单位的 2027 年具体简章为准。","links":[{"type":"招生简章","label":"2027 博士研究生招生简章","url":"https://graduate.sysu.edu.cn/zsw/article/547"},{"type":"招生目录","label":"2027 博士招生学科专业目录","url":"https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/2%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E5%AD%A6%E7%A7%91%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95.pdf"},{"type":"导师计划","label":"中山医学院 2027 博士导师招生计划","url":"https://zssom.sysu.edu.cn/article/12296"},{"type":"报名系统","label":"中山大学博士网上报名系统","url":"https://enroll.sysu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"第一次报名：2026 年 11 月 23 日 10:00—12 月 20 日 24:00；第二次报名拟于 2027 年 4 月上旬开放，以学校后续公告为准。"},{"label":"论文发表要求","value":"校级简章未给医学各招生单位设统一论文篇数或影响因子门槛；科研成果与材料评审标准以中山医学院及各附属医院、培养单位的 2027 年简章为准。"},{"label":"四六级要求","value":"校级简章未公布医学各培养单位统一的四六级分数线；外语能力条件与考核要求以所报招生单位 2027 年简章为准。"}]}},
-  {"id":"xjtu-med","name":"西安交通大学医学部","shortName":"西交医学部","region":"陕西","sourceType":"医学部研究生教育","url":"https://medgs.xjtu.edu.cn/zs/bszs.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 申请-考核已核验","featured":{"scope":"以下为西安交通大学医学部 2027 年普通招考博士“申请-考核”制实施细则，预计招收学术型 25 人、专业学位 110 人，实际招生人数以最终录取结果为准。","links":[{"type":"招生细则","label":"2027 医学部申请-考核实施细则","url":"https://medgs.xjtu.edu.cn/info/1109/15893.htm"},{"type":"博士招生","label":"医学部博士招生栏目","url":"https://medgs.xjtu.edu.cn/zs/bszs.htm"},{"type":"报名系统","label":"2027 博士网报入口","url":"https://yzbm.xjtu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"普通招考：2026 年 11 月 4 日—11 月 18 日"},{"label":"论文发表要求","value":"提交近五年公开发表论文（须附图书馆检索证明）及科研水平证明；未列最低篇数或影响因子门槛"},{"label":"四六级要求","value":"CET-6 ≥ 460；也认可 TOEFL、IELTS、GRE、TEM-4/8 等简章列明的其他成绩"}]}},
-  {"id":"ccmu","name":"首都医科大学","shortName":"首医","region":"北京","sourceType":"研究生招生网","url":"https://yjsh.ccmu.edu.cn/zsgz/bszs/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 申请-考核已核验","featured":{"scope":"首都医科大学已发布 2027 年第一批博士“申请-考核”制招生简章、专业目录及少数民族骨干计划博士招生简章；生物医学工程学院已发布本学院申请-考核细则。补充批次拟于 2027 年 4—5 月开展，具体以学校通知为准。","links":[{"type":"招生通知","label":"2027 申请-考核博士招生简章","url":"https://yjsh.ccmu.edu.cn/zsgz/bszs/13361bda670b40ce9234ea7ae77fd7af.htm"},{"type":"院系细则","label":"生物医学工程学院申请-考核简章","url":"https://bes.ccmu.edu.cn/xwkb_42/a1960bfc726b406f812a4d518456659e.htm"},{"type":"专项计划","label":"2027 少数民族骨干计划博士招生简章","url":"https://yjsh.ccmu.edu.cn/zsgz/bszs/61097d7068ad4b2d985db21665ffe6e4.htm"},{"type":"招生目录","label":"2027 申请-考核博士专业目录","url":"https://yjsh.ccmu.edu.cn/docs/2026-11/820c661b15614230aadc2c4d04aa4f17.pdf"},{"type":"报名系统","label":"2027 普通博士报名系统","url":"https://zsxt.ccmu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"第一批：2026 年 11 月 6 日 10:00—11 月 23 日 10:00"},{"label":"论文发表要求","value":"校级简章未列论文发表的统一硬性门槛；各学院可在本单位工作办法中提出补充材料要求"},{"label":"四六级要求","value":"CET-6 ≥ 425；也认可 TOEFL、GRE、PETS-5、TEM-4、IELTS 等简章列明的其他成绩"}]}},
-  {"id":"smu","name":"南方医科大学","shortName":"南医大","region":"广东","sourceType":"研究生招生网","url":"https://portal.smu.edu.cn/yzw/zsdt.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 全日制博士招生简章已发布","featured":{"entryHeading":"2027 年申请-考核入口","scope":"南方医科大学已公布2027年全日制博士招生简章。学术博士与专业博士均有申请-考核方式；具体批次、招生专业和导师计划须等待后续报考公告。此处仅整理全日制申请-考核要求。","links":[{"type":"招生简章","label":"2027 全日制博士研究生招生简章","url":"https://portal.smu.edu.cn/yzw/info/1002/12571.htm"},{"type":"后续公告","label":"研究生招生网招生动态","url":"https://portal.smu.edu.cn/yzw/zsdt.htm"}],"requirements":[{"label":"报名时间","value":"2027 年申请-考核报考批次及具体截止时间尚未发布；学校将另发报考公告"},{"label":"论文发表要求","value":"普通非定向申请者无统一发表篇数；以论文作为英语达标依据或报考定向就业者，须满足简章所列署名、分区或科研成果条件"},{"label":"四六级要求","value":"CET-6 ≥425，或 IELTS ≥6、TOEFL ≥80 等简章认可的成绩；也可凭符合要求的英文学术论文证明英语水平"}],"materialSubmission":{"format":"网报及寄送材料，具体要求待报考公告","paperDeadline":"待报考公告","note":"校级简章要求按公告完成报名、寄送材料与缴费；具体批次另行通知"}}},
-  {"id":"cqmu","name":"重庆医科大学","shortName":"重医","region":"重庆","sourceType":"院校官网","url":"https://www.cqmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"njmu","name":"南京医科大学","shortName":"南医","region":"江苏","sourceType":"研究生招生网","url":"https://yjszs.njmu.edu.cn/10189/list.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 第二阶段申请-考核报考须知已发布","featured":{"scope":"南京医科大学 2027 年全日制博士普通招考实行申请-考核。第二阶段网报须知和可报导师目录已公布；部分导师计划已被校内选拔占满，报名前须核对第二阶段目录。","links":[{"type":"招生简章","label":"2027 全日制博士招生简章及目录","url":"https://yjszs.njmu.edu.cn/2026/1013/c10189a307820/page.htm"},{"type":"报考须知","label":"2027 第二阶段申请-考核报考须知","url":"https://yjszs.njmu.edu.cn/2026/1123/c10171a310029/page.htm"},{"type":"导师目录","label":"2027 第二阶段可报导师及专业目录","url":"https://yjszs.njmu.edu.cn/_upload/article/files/98/dd/0d5c42d1441aa340c00e7b6fed71/b26ffc1a-59c7-4656-9425-e0376e3b7f85.pdf"},{"type":"报名系统","label":"2027 博士网报入口","url":"http://yzks.njmu.edu.cn:8080/logon"}],"requirements":[{"label":"报名时间","value":"第二阶段申请-考核：2026 年 11 月 27 日 10:00—12 月 18 日 10:00；网报、上传材料及缴费均须在截止前完成"},{"label":"论文发表要求","value":"科研成果证明材料（论文、专著、专利等）按个人情况作为附加材料上传；报考条件以招生简章及培养单位细则为准"},{"label":"四六级要求","value":"需上传英语水平证明；校级简章认可 CET-6 通过或 ≥ 426 等条件，具体按简章核对"}],"materialSubmission":{"format":"电子版；原件入学后提交","paperDeadline":"报考登记表及专家推荐信原件入学后交学院，未公布单独截止日","note":"报名材料扫描合成 PDF 上传；培养单位可能另有要求"}}},
-  {"id":"tmu","name":"天津医科大学","shortName":"天医","region":"天津","sourceType":"研究生院","url":"https://gs.tmu.edu.cn/2026/1110/c3145a90926/page.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 申请－考核已发布","mentorUrl":"https://gmsadm.tmu.edu.cn/dsfc/home","featured":{"entryHeading":"2027 年申请－考核入口","scope":"以下仅展示天津医科大学 2027 年全日制“申请－考核”制博士信息，不展示本科直博或硕博连读。报考仅限招生目录中标有“申请－考核”的导师；学术与专业学位博士均以目录、导师计划和学院审核结果为准。","links":[{"type":"招生章程","label":"2027 年全日制博士招生章程","url":"https://gs.tmu.edu.cn/2026/1110/c3145a90926/page.htm"},{"type":"招生目录","label":"2027 年专业及导师查询表","url":"https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"},{"type":"报名系统","label":"天津医科大学博士报名系统","url":"http://yzbm.tmu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"首次网上报名及材料提交：2026 年 11 月 12 日至 11 月 19 日 17:00；退回修改或补充材料截止 11 月 27 日 11:00"},{"label":"论文发表要求","value":"未设统一的论文发表数量门槛；如硕士期间已发表论文须上传扫描件，学院审核将综合学习成绩、研究实践、发表文章和获奖等择优确定入围考生"},{"label":"四六级要求","value":"CET-6 ≥ 425；也认可 TEM-8 合格、TOEFL ≥ 90、GRE（新）≥ 305、IELTS ≥ 6 等章程列明条件"},{"label":"专业学位材料","value":"临床或口腔医学专业学位博士还须按应届或往届身份提交医师资格与住院医师规范化培训相关证明；具体专业对应要求见招生章程附件"}],"materialSubmission":{"format":"电子版（网上提交）","paperDeadline":"官方未说明","note":"公告载明首次网上报名及材料提交；补充材料可按要求修改"}}},
-  {"id":"cmu","name":"中国医科大学","shortName":"中国医大","region":"辽宁","sourceType":"院校官网","url":"https://www.cmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"hrbmu","name":"哈尔滨医科大学","shortName":"哈医大","region":"黑龙江","sourceType":"院校官网","url":"https://www.hrbmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"zzu-med","name":"郑州大学医学院","shortName":"郑大医学院","region":"河南","sourceType":"院校官网","url":"https://med.zzu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"sdu-qilu","name":"山东大学齐鲁医学院","shortName":"齐鲁医学院","region":"山东","sourceType":"研究生招生信息网","url":"https://www.yz.sdu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 博士章程及专业目录已发布","featured":{"entryHeading":"2027 年普通招考入口","scope":"山东大学已发布 2027 年博士研究生招生章程与专业目录。普通申请-考核的具体报名时间和齐鲁医学相关招生单位附加条件仍须以学校及院系后续通知为准；导师资格认定通知仅供导师线索参考。","links":[{"type":"招生章程","label":"2027 博士研究生招生章程","url":"https://www.yz.sdu.edu.cn/info/1022/1508.htm"},{"type":"招生目录","label":"2027 博士研究生招生专业目录","url":"https://www.yz.sdu.edu.cn/info/1011/1503.htm"},{"type":"报名平台","label":"研究生招生管理平台（2027 报名待通知）","url":"https://yanzhao.sdu.edu.cn/"},{"type":"导师资格","label":"齐鲁医学院 2027 博导招生资格认定通知","url":"https://qlyxjxgl.sdu.edu.cn/info/1979/16491.htm"}],"requirements":[{"label":"报名时间","value":"校级章程预计 2026 年 12 月或 2027 年 4 月开展申请-考核报名；具体日期、办法及医学招生单位安排另行通知"},{"label":"论文发表要求","value":"校级章程对按硕士毕业同等学力身份报考者另列科研成果条件；其他申请者须核对医学招生单位及专业目录附加条件"},{"label":"四六级要求","value":"请核对所报医学招生单位和专业目录的外语要求；校级章程未给出统一四六级分数线"}],"materialSubmission":{"format":"网报上传电子申请材料；院系另有要求以通知为准","paperDeadline":"待医学招生单位通知","note":"校级章程列有科研计划书等材料；具体材料和提交方式以报考单位要求为准"}}},
-  {"id":"jlu-bq","name":"吉林大学白求恩医学部","shortName":"白求恩医学部","region":"吉林","sourceType":"研究生招生网","url":"https://yzb.jlu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 多个医学培养单位细则已发布","featured":{"entryHeading":"2027 年申请－考核入口","scope":"吉林大学 2027 年全日制博士招生简章覆盖医学学科，基础医学院、公共卫生学院及白求恩口腔医学院已发布申请－考核细则和专业/导师安排。此卡仅展示普通招考/申请－考核信息，不展示本科直博；其他白求恩医学部培养单位仍须以本单位细则为准。","links":[{"type":"招生通知","label":"2027 全日制博士招生简章","url":"https://yzb.jlu.edu.cn/info/1051/3731.htm"},{"type":"院系细则","label":"基础医学院博士招生实施细则","url":"https://medicine.jlu.edu.cn/info/1022/8471.htm"},{"type":"院系细则","label":"公共卫生学院博士招生实施细则","url":"https://sph.jlu.edu.cn/info/1146/9901.htm"},{"type":"院系细则","label":"白求恩口腔医学院博士招生实施细则","url":"https://jdkq.jlu.edu.cn/info/1008/5702.htm"},{"type":"招生目录","label":"2027 博士专业目录（见简章及院系附件）","url":"https://yzb.jlu.edu.cn/info/1051/3731.htm"},{"type":"报名系统","label":"吉林大学博士报名入口","url":"https://yzbbm.jlu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"网上报名及缴费：2026 年 11 月 10 日—25 日；公共卫生学院材料须于 11 月 27 日 11:00 前发送，口腔医学院材料须于 11 月 30 日前上传"},{"label":"论文发表要求","value":"各单位标准不同：基础医学院要求提交科研工作报告或研究论文；公共卫生学院原则上须符合论文、授权发明专利或突出贡献标准之一，未达标者可按细则以投稿论文参加严格能力考核"},{"label":"四六级要求","value":"公共卫生学院要求 CET-6 ≥ 425；也认可 TOEFL ≥ 90、IELTS ≥ 6、GRE ≥ 300、TEM-4/8 ≥ 60、WSK（PETS-5）≥ 60 或英语国家/地区学位。其他培养单位以本单位细则为准"},{"label":"专业学位材料","value":"公共卫生专业学位博士优先公共卫生硕士；非公共卫生背景申请者须有 ≥ 1 年相关工作经历。口腔专业学位博士另须按细则提供口腔医师资格及住院医师规范化培训/临床工作证明"}],"materialSubmission":{"format":"电子版（上传；部分单位另行发送）","paperDeadline":"官方未说明","note":"口腔医学院要求上传；其他单位以各自实施细则为准"}}},
-  {"id":"suda-med","name":"苏州大学苏州医学院","shortName":"苏州医学院","region":"江苏","sourceType":"学院官网","url":"https://jcyx.suda.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 博导上岗申请已发布","featured":{"entryHeading":"2027 年导师资格信息","scope":"此条为苏州大学基础医学院（100100 基础医学）2027 年博士生导师上岗招生申请工作通知，反映导师端的资格/上岗安排，不是考生报名或招生简章。","links":[{"type":"导师资格","label":"2027 博导上岗招生申请通知","url":"https://jcyx.suda.edu.cn/ee/34/c14613a716340/page.htm"}],"requirements":[{"label":"报名时间","value":"博士生导师上岗申请截至 2026 年 10 月 20 日 16:00；这不是考生博士报名时间"},{"label":"论文发表要求","value":"该通知面向导师资格自审与上岗申请，不构成考生论文发表要求"},{"label":"四六级要求","value":"该通知面向导师资格自审与上岗申请，不构成考生英语或四六级要求"}]}},
-  {"id":"ahmu","name":"安徽医科大学","shortName":"安医大","region":"安徽","sourceType":"院校官网","url":"https://www.ahmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"wmu","name":"温州医科大学","shortName":"温医大","region":"浙江","sourceType":"院校官网","url":"https://www.wmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"gzhmu","name":"广州医科大学","shortName":"广医","region":"广东","sourceType":"院校官网","url":"https://www.gzhmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"xzhmu","name":"徐州医科大学","shortName":"徐医大","region":"江苏","sourceType":"院校官网","url":"https://www.xzhmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"fjmu","name":"福建医科大学","shortName":"福医大","region":"福建","sourceType":"研究生院及学院官网","url":"https://yjsy.fjmu.edu.cn/2438/list.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 普通招考申请-考核已核验","featured":{"scope":"已核验 2027 年全日制博士招生简章、专业目录及院系实施细则。普通招考实行申请-考核；网报阶段已经结束，审核通过者仍须按时缴费。","links":[{"type":"招生简章","label":"2027 全日制博士招生简章","url":"https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"},{"type":"招生目录","label":"2027 博士专业目录及导师计划","url":"https://yjsy.fjmu.edu.cn/_upload/article/files/ba/b5/5a823b434fc7af3cde5621f939c8/f108696d-7652-4c57-9a40-6d4c7cd375a4.pdf"},{"type":"院系细则","label":"2027 各学院申请-考核细则","url":"https://yjsy.fjmu.edu.cn/2026/1106/c2438a221256/page.htm"}],"requirements":[{"label":"报名时间","value":"普通招考网上报名：2026 年 11 月 2 日—11 月 18 日；审核通过者于 11 月 23 日—25 日缴费"},{"label":"论文发表要求","value":"硕士学位报考者无统一最低发表篇数；科研成果纳入资格评审。以学士学位报考者另有论文或成果等同等学力条件"},{"label":"四六级要求","value":"CET-6 通过或 ≥ 425；也接受简章列明的其他英语成绩或高水平英文学术论文"}],"materialSubmission":{"format":"电子版","paperDeadline":"不适用","note":"申请材料原件扫描后上传网报系统；简章未列纸质寄送要求"}}},
-  {"id":"kmmu","name":"昆明医科大学","shortName":"昆医大","region":"云南","sourceType":"院校官网","url":"https://www.kmmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"xjmu","name":"新疆医科大学","shortName":"新医大","region":"新疆","sourceType":"院校官网","url":"https://www.xjmu.edu.cn/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"已登记"},
-  {"id":"plamc","name":"中国人民解放军医学院","shortName":"解放军医学院","region":"北京","sourceType":"研招网院校信息","url":"https://yz.chsi.com.cn/sch/listYzZyjs--schId-367823%2CcategoryId-692179215.dhtml","degreeTypes":["学术博士","专业博士"],"fields":["医学博士","军队/地方计划"],"status":"已登记 · 军队与地方计划须分别核验"},
-  {"id":"afmu","name":"空军军医大学","shortName":"空军军医大","region":"陕西","sourceType":"研究生院博士招生","url":"https://www.fmmu.edu.cn/yjsy/zsjy/bssqsh.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士","军队/地方计划"],"status":"已登记 · 军队与地方计划须分别核验"},
-  {"id":"nmmu","name":"海军军医大学","shortName":"海军军医大","region":"上海","sourceType":"招生信息网","url":"https://ao.smmu.edu.cn/yjszs/list2.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士","军队/地方计划"],"status":"2027 博士章程与目录已发布","featured":{"entryHeading":"2027 年申请－考核入口","scope":"海军军医大学已发布 2027 年博士招生章程。普通招考的军队（含文职）与无军籍地方考生均实行申请－考核；本卡仅展示普通招考信息，不展示直博安排。","links":[{"type":"招生章程","label":"2027 博士招生章程","url":"https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"},{"type":"招生目录","label":"2027 博士专业目录（含导师简介）","url":"https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"},{"type":"报名材料","label":"报名登记表、推荐书与体检表","url":"https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"},{"type":"报名系统","label":"研招网－博士网报（按章程确认时段）","url":"https://yz.chsi.com.cn/bsbm/"}],"requirements":[{"label":"报名时间","value":"材料须于 2026 年 12 月 15 日前邮件发送并以 EMS 寄送或送达院系；网上确认：2027 年 1 月 1 日 08:00—1 月 5 日 16:30"},{"label":"论文发表要求","value":"应届生近三年、往届生近五年须以第一作者（含共同一作前 3 位）发表与报考专业相关的 SCI/EI（非会议）或核心期刊论著 ≥ 1 篇；章程列有高水平成果可免受部分条件限制的情形"},{"label":"四六级要求","value":"CET-6 ≥ 425；亦认可 IELTS ≥ 6、TOEFL ≥ 80、GRE ≥ 305、TEM-4 ≥ 60、WSK（PETS-5）合格或英语授课学位经历"},{"label":"导师/计划","value":"章程附件已公布专业目录及导师简介；目录内导师均可接受无军籍地方考生报名，是否接受以导师考核为准。地方计划预告 83 名，最终以主管部门下达计划为准"}],"materialSubmission":{"format":"电子版 + 纸质版","paperDeadline":"2026 年 12 月 15 日","note":"材料须邮件发送，并以 EMS 寄送或送达院系"}}},
-  {"id":"amum","name":"陆军军医大学","shortName":"陆军军医大","region":"重庆","sourceType":"研究生招生网","url":"https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=24&master=y","degreeTypes":["学术博士","专业博士"],"fields":["医学博士","军队/地方计划"],"status":"2027 博士普通招考信息待核验","featured":{"scope":"已登记陆军军医大学官方研究生招生入口。截至 2026 年 11 月 22 日，未核实到 2027 年普通招考博士简章、目录及报名时段；军队计划和地方计划须分别查阅官方公告。","links":[{"type":"官方入口","label":"研究生招生官方栏目","url":"https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=24&master=y"}],"requirements":[{"label":"报名时间","value":"2027 年普通招考报名时间待官方公布"},{"label":"论文发表要求","value":"2027 年普通招考要求待官方公布"},{"label":"四六级要求","value":"2027 年普通招考要求待官方公布"}]}},
-  {"id":"tongji-med","name":"同济大学医学院","shortName":"同济医学院","region":"上海","sourceType":"医学院博士招生","url":"https://med.tongji.edu.cn/yjsjx/zsxx1/bszs.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 医学院申请-考核实施办法已发布","featured":{"entryHeading":"2027 年申请－考核入口","scope":"同济大学已发布 2027 年博士招生章程、专业目录和网报公告；医学院于 11 月 24 日发布申请-考核实施办法。医学报考条件及材料以医学院原文为准。","links":[{"type":"招生章程","label":"2027 博士研究生招生章程","url":"https://yz.tongji.edu.cn/info/1017/4290.htm"},{"type":"招生目录","label":"2027 博士专业目录（按学院排序）","url":"https://yzbm.tongji.edu.cn/zsml/bszsml/index/2027"},{"type":"网报公告","label":"2027 博士生网报公告","url":"https://yz.tongji.edu.cn/info/1011/4291.htm"},{"type":"报名系统","label":"2027 博士报考服务系统","url":"https://yzbm.tongji.edu.cn/logon"},{"type":"院系细则","label":"2027 医学院申请-考核实施办法","url":"https://med.tongji.edu.cn/info/1324/14453.htm"}],"requirements":[{"label":"报名时间","value":"秋季入学申请－考核制第一批：2026 年 11 月 17 日 08:00—12 月 23 日 17:00；具体报名时间以医学院或口腔医学院细则为准。学校后续或酌情开放第二批。"},{"label":"论文发表要求","value":"校级网报公告未对医学考生设置统一的论文发表篇数或影响因子门槛；须按所报培养单位“申请－考核”实施办法提交科研成果及相关材料。"},{"label":"四六级要求","value":"医学院 2027 年实施办法已发布；英语要求请以院系细则原文核对。"}]}},
-  {"id":"ncu-jxmed","name":"南昌大学江西医学院","shortName":"南昌医学院","region":"江西","sourceType":"研究生院及基础医学院","url":"https://yjsy.ncu.edu.cn/zsgz/bszs.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 第一批申请-考核已核验","mentorUrl":"https://sbms.ncu.edu.cn/szdw/dsjs/index.htm","featured":{"scope":"已核验南昌大学 2027 年博士招生章程、第一批次通知及基础医学院细则。此处报名与纸质材料日期针对基础医学院；其他医学培养单位以各学院公告为准。","links":[{"type":"招生章程","label":"2027 博士研究生招生章程","url":"https://yjsy.ncu.edu.cn/info/1171/47956.htm"},{"type":"批次通知","label":"2027 第一批次博士招生通知","url":"https://yjsy.ncu.edu.cn/info/1191/47996.htm"},{"type":"院系细则","label":"2027 基础医学院第一批招生通知及导师计划","url":"https://sbms.ncu.edu.cn/tzgg/f53de03853b146a09b6050e400200b68.htm"},{"type":"招生目录","label":"2027 第一批全日制博士招生目录","url":"https://yjsy.ncu.edu.cn/nanchangdaxue2027niandiyipiciquanrizhiboshiyanjiushengzhaoshengmulu.pdf"},{"type":"报名系统","label":"2027 博士报考服务系统","url":"https://gsas.ncu.edu.cn/"}],"requirements":[{"label":"报名时间","value":"基础医学院第一批：2026 年 11 月 12 日—12 月 10 日；其他学院见各自细则"},{"label":"论文发表要求","value":"提交公开发表论文、专著等成果证明（如有）；基础医学院通知未列统一最低发表篇数"},{"label":"四六级要求","value":"可提交 CET-4、CET-6、TOEFL 或 IELTS 成绩；未达基础医学申请-考核英语要求者需参加校内英语测试"}],"materialSubmission":{"format":"电子版和纸质版","paperDeadline":"基础医学院：2026 年 12 月 10 日 17:00 前现场送达；邮寄以 12 月 10 日邮戳为准","note":"网报上传 PDF；纸质材料送交或邮寄基础医学院"}}},
-  {"id":"xmu-med","name":"厦门大学医学院","shortName":"厦大医学院","region":"福建","sourceType":"医学院博士招生","url":"https://med.xmu.edu.cn/yjspy/sbszs.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 申请-考核已核验","featured":{"entryHeading":"2027 年申请-考核入口","scope":"已核验厦门大学医学院 2027 年“医学科学家”项目申请-考核办法。该项目面向符合其临床医学专业型硕士背景等条件的申请人；全校普通招考的报名和材料要求仍以厦门大学招生网及医学院后续公告为准。","links":[{"type":"招生通知","label":"2027 医学科学家项目申请-考核办法","url":"https://med.xmu.edu.cn/info/1232/70473.htm"},{"type":"招生简章","label":"2027 博士研究生招生章程","url":"https://zs.xmu.edu.cn/info/1174/37262.htm"},{"type":"报名系统","label":"2027 博士网报入口","url":"https://bsbm.xmu.edu.cn"}],"requirements":[{"label":"项目报名时间","value":"医学科学家项目：2026 年 9 月 30 日—10 月 20 日；全校普通招考网报：2026 年 11 月 15 日—12 月 5 日 17:00"},{"label":"论文发表要求","value":"医学科学家项目不要求申请人具有实验室科研经历；其他医学博士项目的成果要求以各单位选拔办法为准"},{"label":"四六级要求","value":"医学科学家项目：CET-4 ≥ 425；或 TOEFL iBT ≥ 90、IELTS ≥ 6.0 等同等英语成绩"}]}},
-  {"id":"nju-med","name":"南京大学医学院","shortName":"南大医学院","region":"江苏","sourceType":"校研招网及医学院","url":"https://med.nju.edu.cn/zsxx/list.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 普通招考及医学院细则已发布","mentorUrl":"https://med.nju.edu.cn/10880/list.htm","featured":{"scope":"南京大学已发布 2027 年博士招生章程、目录和普通招考网报须知；医学院分别发布基础医学／生物与医药、临床医学／口腔医学申请-考核细则。材料寄送和分专业条件须按对应医学院细则核对。","links":[{"type":"招生章程","label":"2027 博士研究生招生章程","url":"https://yzb.nju.edu.cn/f7/95/c47864a849813/page.htm"},{"type":"招生目录","label":"2027 博士研究生招生目录","url":"https://yzb.nju.edu.cn/f7/af/c47864a849839/page.htm"},{"type":"网报须知","label":"2027 普通招考网上报名须知","url":"https://yzb.nju.edu.cn/f7/98/c47865a849816/page.htm"},{"type":"院系细则","label":"2027 基础医学／生物与医药申请-考核","url":"https://med.nju.edu.cn/f7/ea/c40983a849898/page.htm"},{"type":"院系细则","label":"2027 临床／口腔医学申请-考核","url":"https://med.nju.edu.cn/f7/e9/c40983a849897/page.htm"},{"type":"报名系统","label":"2027 博士网报入口","url":"https://gs.nju.edu.cn/"}],"requirements":[{"label":"报名时间","value":"普通招考网上报名：2026 年 11 月 25 日—12 月 28 日 17:00；医学院材料要求及截止时间以对应细则为准"},{"label":"论文发表要求","value":"按医学院对应申请-考核细则提交科研成果；暂不概括为全院统一发表门槛"},{"label":"四六级要求","value":"按基础医学／生物与医药或临床／口腔医学对应细则核对，暂不概括为全院统一分数线"}],"materialSubmission":{"format":"以医学院细则为准","paperDeadline":"院系纸质材料截止时间待核验","note":"先完成校级网报；院系提交方式以对应实施细则为准"}}},
-  {"id":"ucas-med","name":"中国科学院大学医学院","shortName":"国科大医学院","region":"北京","sourceType":"国科大招生信息网","url":"https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8020022027","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 普通招考网报已发布","featured":{"entryHeading":"2027 年普通招考入口","scope":"国科大2027年秋季入学普通招考实行网上报名，除少数民族骨干计划外实行申请-考核。各医学相关研究所或院系可能提前截止，应核对报考单位与导师公告。","links":[{"type":"网报公告","label":"2027 秋季入学博士网上报名公告","url":"https://admission.ucas.edu.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"},{"type":"报名系统","label":"中国科学院大学招生信息网","url":"https://admission.ucas.ac.cn/"},{"type":"招生单位","label":"医学相关招生单位目录","url":"https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8020022027"}],"requirements":[{"label":"报名时间","value":"2026 年 12 月 7 日—2027 年 1 月 8 日；部分单位提前结束，以报考研究所或院系公告为准"},{"label":"论文发表要求","value":"按报考研究所、院系和导师的申请-考核要求核对；校级网报公告未列统一发表篇数"},{"label":"四六级要求","value":"按报考研究所或院系具体要求核对；校级网报公告未列统一四六级分数线"}],"materialSubmission":{"format":"网上报名 + 纸质材料邮寄或送交报考单位","paperDeadline":"2027 年 1 月 18 日前；单位提前截止则从其规定","note":"纸质材料寄报考研究所或院系，不寄国科大招生办公室"}}},
-  {"id":"ustc-med","name":"中国科学技术大学生命科学与医学部","shortName":"中科大生命医学院","region":"安徽","sourceType":"研究生招生在线","url":"https://yz.ustc.edu.cn/column/new/2/179?num=2","degreeTypes":["学术博士","专业博士"],"fields":["医学博士","生命医学"],"status":"已登记 · 2027 普通招考待核验"},
-  {"id":"tju-med","name":"天津大学医学院","shortName":"天大医学院","region":"天津","sourceType":"研究生招生网","url":"https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士","生命医学"],"status":"2027 博士招生办法已发布"},
-  {"id":"nankai-med","name":"南开大学医学院","shortName":"南开医学院","region":"天津","sourceType":"医学院博士招生","url":"https://medical.nankai.edu.cn/6633/list.htm","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 申请-考核已核验","featured":{"entryHeading":"2027 年申请-考核入口","scope":"已核验南开大学医学院 2027 年临床医学、口腔医学博士专业学位申请-考核细则。医学院还发布了学术学位博士相关细则，具体专业、导师、材料条件以对应院系通知及学校目录为准。","links":[{"type":"院系细则","label":"2027 临床/口腔专业博士申请-考核细则","url":"https://medical.nankai.edu.cn/2026/1103/c6633a605887/page.htm"},{"type":"招生目录","label":"2027 医学院博士招生专业目录","url":"https://yzb.nankai.edu.cn/2026/1029/c2967a605429/page.htm"},{"type":"报名通知","label":"2027 博士网上报名通知","url":"https://graduate.nankai.edu.cn/_t3/2026/1104/c83a605998/page.htm"}],"requirements":[{"label":"报名时间","value":"第一批：2026 年 11 月 5 日—11 月 15 日；第二批：2027 年 4 月 1 日—4 月 20 日"},{"label":"论文发表要求","value":"以临床医学、口腔医学专业博士对应细则和报考导师要求为准"},{"label":"四六级要求","value":"以南开大学 2027 年博士招生简章及医学院对应细则为准"}]}},
-  {"id":"lzu-med","name":"兰州大学医学部","shortName":"兰大医学部","region":"甘肃","sourceType":"研究生招生网及基础医学院","url":"https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2026/1111/340084.html","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 基础医学院申请-考核已核验","mentorUrl":"https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2024/1105/287791.html","featured":{"scope":"已核验兰州大学基础医学院 2027 年普通招考申请-考核实施方案及招生导师介绍。本卡日期仅适用于基础医学院第一批；其他医学学院按各自细则。","links":[{"type":"招生章程","label":"2027 兰州大学博士招生章程","url":"https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339720.html"},{"type":"院系细则","label":"2027 基础医学院申请-考核实施方案","url":"https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2026/1111/340084.html"},{"type":"导师计划","label":"基础医学院博士招生专业及导师","url":"https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2024/1105/287791.html"},{"type":"报名系统","label":"2027 博士网报入口","url":"https://yjszs.lzu.edu.cn/lzubsbm/"}],"requirements":[{"label":"报名时间","value":"基础医学院第一批：2026 年 11 月 20 日 09:00—12 月 20 日 17:00；补充批次视剩余计划另行公告"},{"label":"论文发表要求","value":"按个人实际情况提交代表性论文、专著、专利等科研成果；基础医学院方案未设统一最低发表篇数"},{"label":"四六级要求","value":"可提交 CET-4、CET-6、TOEFL、IELTS、GRE 等外语能力证明；方案未列统一分数门槛"}],"materialSubmission":{"format":"电子版；现场确认核验纸质材料","paperDeadline":"现场确认预计 2027 年 1 月上旬，具体日期另行通知","note":"网报阶段上传电子材料；现场确认携带原件及复印件"}}},
-  {"id":"gxmu","name":"广西医科大学","shortName":"广西医大","region":"广西","sourceType":"研究生院","url":"https://yjs.gxmu.edu.cn/zsgz/bsyjszs/","mentorUrl":"https://yjs.gxmu.edu.cn/dsgl/dsgs/","degreeTypes":["学术博士","专业博士"],"fields":["医学博士"],"status":"2027 全日制公开招考报名通知已发布","featured":{"entryHeading":"2027 年公开招考入口","scope":"广西医科大学2027年全日制博士公开招考面向符合简章条件的考生。报名须在学校研究生院系统和中国研招网两个网站完成；专业与导师以公开招考目录为准。","links":[{"type":"招生简章","label":"2027 全日制博士研究生招生简章","url":"https://yjs.gxmu.edu.cn/tzxw/tzgg/t241318.html"},{"type":"报名通知","label":"2027 全日制博士公开招考网报通知","url":"https://yjs.gxmu.edu.cn/tzxw/tzgg/t243437.html"},{"type":"招生目录","label":"2027 公开招考专业与导师目录","url":"https://yjs.gxmu.edu.cn/tzxw/tzgg/P020261210422199138418.xlsx"},{"type":"报名系统","label":"学校研究生院报名入口","url":"https://yjs.gxmu.edu.cn/"},{"type":"报名系统","label":"中国研招网博士网报","url":"https://yz.chsi.com.cn/bsbm/"}],"requirements":[{"label":"报名时间","value":"公开招考：2026 年 12 月 10 日 08:00—12 月 25 日 18:00；须在学校系统和中国研招网均完成报名"},{"label":"论文发表要求","value":"公开招考简章未列普通硕士学历申请者统一发表篇数；同等学力及具体专业条件以招生简章核对"},{"label":"四六级要求","value":"公开招考简章未列统一四六级分数线；初试包含全国医学博士英语考试"}],"materialSubmission":{"format":"电子版扫描件上传学校报名系统；纸质报名材料先自行留存","paperDeadline":"报名阶段无需寄送；复试提交材料时间待通知","note":"报考资格审核通过者须在 2027 年 1 月 6—7 日缴费"}}}
+  {
+    "id": "pumch",
+    "name": "北京协和医学院",
+    "shortName": "协和",
+    "region": "北京",
+    "sourceType": "研究生招生网",
+    "url": "https://graduate.pumc.edu.cn/zsw/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 网报提示已发布",
+    "featured": {
+      "scope": "北京协和医学院已发布 2027 年普通招考“申请-考核”博士招生简章、目录及网报提示，覆盖全日制学术学位和专业学位博士。本卡片只展示普通申请-考核信息，不包含面向本科毕业生的协和医班。",
+      "links": [
+        {
+          "type": "招生通知",
+          "label": "2027 申请-考核博士招生简章",
+          "url": "https://graduate.pumc.edu.cn/zsw/info/1004/2300.htm"
+        },
+        {
+          "type": "网报提示",
+          "label": "申请-考核博士网上报名提示",
+          "url": "https://graduate.pumc.edu.cn/zsw/info/1004/2305.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士专业目录及导师",
+          "url": "https://graduate.pumc.edu.cn/zsw/info/1013/2302.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "https://graduate.pumc.edu.cn/zsw/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 11 月 10 日 10:00—12 月 10 日 10:00"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "未设明示最低篇数或影响因子门槛；须提交代表性学术成果，含发表或录用论文清单及全文"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 425，或符合招生简章列明的其他英语成绩；有效证明须在报名截止前提交"
+        }
+      ],
+      "materialSubmission": {
+        "format": "仅电子版",
+        "paperDeadline": "不接收纸质版",
+        "note": "报名、缴费和材料上传均须于 2026 年 12 月 10 日 10:00 前完成"
+      }
+    },
+    "mentorUrl": "https://yzbss.pumc.edu.cn/"
+  },
+  {
+    "id": "bjmu",
+    "name": "北京大学医学部",
+    "shortName": "北医",
+    "region": "北京",
+    "sourceType": "研究生招生网",
+    "url": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 申请-考核已核验",
+    "featured": {
+      "scope": "以下为北京大学医学部已发布的 2027 年博士“申请-考核”信息，覆盖学术、专业学位博士。各招生单位的材料寄送、附加条件和考核安排以本单位细则为准。",
+      "links": [
+        {
+          "type": "招生通知",
+          "label": "2027 博士招生简章",
+          "url": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/d185d6a41b344c7b9f22e538c4cf086f.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 各招生单位申请-考核细则汇总",
+          "url": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/6ae01b5460df4a328824cb6eb57e8586.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士专业目录",
+          "url": "https://yjsy.bjmu.edu.cn/docs/2026-10/978ba00aff384aaab67657f9e435b0e2.pdf"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "https://admission.pku.edu.cn/applications/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 10 月 26 日 09:00—12 月 25 日 17:00"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "须提交硕士论文、已发表学术论文及原创成果等材料；校级简章未设统一最低篇数或影响因子门槛"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 440；也认可简章列明的其他英语成绩，部分同等学力情形另有规定"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tsinghua-med",
+    "name": "清华大学医学院",
+    "shortName": "清华医学院",
+    "region": "北京",
+    "sourceType": "研究生招生网",
+    "url": "https://yz.tsinghua.edu.cn/zsxx/bszs/jzml.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 医学博士简章已核验",
+    "featured": {
+      "scope": "本卡已核验清华大学基础医学院的 2027 年普通招考（申请-考核）信息，以及临床医学院卓越医师（非全日制）专业博士项目。临床、药学和生物医学工程等其他医学相关院系仍须分别以其招生简章为准。",
+      "links": [
+        {
+          "type": "招生通知",
+          "label": "2027 基础医学院博士简章",
+          "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/7f884a26-228c-41d2-92ea-d447646dd364?yxsdm=501"
+        },
+        {
+          "type": "专项招生",
+          "label": "2027 卓越医师（非全日制）专业博士简章",
+          "url": "https://yzbm.tsinghua.edu.cn/publish/s03/s0302/detail/a81f81ab-4e82-4848-96fb-cb6e515952d0"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士招生简章目录",
+          "url": "https://yz.tsinghua.edu.cn/zsxx/bszs/jzml.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士申请服务系统",
+          "url": "https://yzbm.tsinghua.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "基础医学院普通招考冬季批次：2026 年 11 月 1 日 10:00—11 月 30 日 15:00；卓越医师项目：11 月 1 日 12:00—12 月 31 日 16:00"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "基础医学院按要求提交已发表论文、出版物或学术成果证明（如有）；未列普通招考统一最低篇数门槛"
+        },
+        {
+          "label": "英语要求",
+          "value": "基础医学院认可 CET-4 ≥ 500 或 CET-6 ≥ 470 等证明；卓越医师项目须最迟于入学前通过全国医学博士外语统一考试"
+        }
+      ]
+    }
+  },
+  {
+    "id": "fudan-shmc",
+    "name": "复旦大学上海医学院",
+    "shortName": "复旦上医",
+    "region": "上海",
+    "sourceType": "研究生招生网",
+    "url": "https://gsao.fudan.edu.cn/15005/list.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 章程及上医网报时间已发布",
+    "mentorUrl": "https://supervisor.fudan.edu.cn/",
+    "featured": {
+      "entryHeading": "2027 年上医普通招考入口",
+      "scope": "复旦大学已发布 2027 年博士招生章程、网报须知和持续更新的院系申请-考核办法。上海医学院各招生单位的报名时段单独安排；基础医学院、公共卫生学院、临床医学院等具体条件与材料以对应院系办法及报考系统为准，不纳入直博或硕博连读。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 博士研究生招生章程",
+          "url": "https://gsao.fudan.edu.cn/48/85/c15015a804997/page.htm"
+        },
+        {
+          "type": "网报须知",
+          "label": "2027 博士研究生网上报名须知",
+          "url": "https://gsao.fudan.edu.cn/48/80/c15014a804992/page.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 各院系申请-考核办法（持续更新）",
+          "url": "https://gsao.fudan.edu.cn/20/82/c15015a794754/page.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "复旦研究生报考服务系统入口",
+          "url": "https://gsao.fudan.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "上海医学院各招生单位：2026 年 12 月 25 日 10:00—2027 年 1 月 31 日 17:00；具体起止时间及调整以报考服务系统为准"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "按所报医学招生单位 2027 年申请-考核办法核对；校级网报须知未列统一最低篇数"
+        },
+        {
+          "label": "四六级要求",
+          "value": "按所报医学招生单位 2027 年申请-考核办法核对；校级网报须知未列统一分数线"
+        }
+      ],
+      "materialSubmission": {
+        "format": "网报上传电子材料；院系另行要求以细则为准",
+        "paperDeadline": "待对应院系明确",
+        "note": "专家推荐信由推荐人收到系统邮件后 10 日内提交"
+      }
+    }
+  },
+  {
+    "id": "shsmu",
+    "name": "上海交通大学医学院",
+    "shortName": "上交医学院",
+    "region": "上海",
+    "sourceType": "医学院研究生院",
+    "url": "https://www.shsmu.edu.cn/yjsy/zsgz1/zssy/bszs.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 博士申请-考核简章已核验",
+    "mentorUrl": "https://daoshi.shsmu.edu.cn/dsxxgl/dsfc/yxlist",
+    "featured": {
+      "scope": "已核验医学院 2027 年博士研究生招生简章中的申请-考核部分，覆盖医学学术与专业学位博士；本卡不含直博、硕博连读或海南专项。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 博士研究生招生简章",
+          "url": "https://www.shsmu.edu.cn/yjsy/info/1052/8210.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士招生目录（简章附件）",
+          "url": "https://www.shsmu.edu.cn/yjsy/info/1052/8210.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "https://yzb.sjtu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "申请-考核：2026 年 11 月 18 日—12 月 15 日 17:00；后续新增计划另行公告"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "提交第一作者论文、专利等科研成果证明；简章未设统一最低发表篇数"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 425，或符合简章列明的 TOEFL、IELTS、GRE、英语授课学位等条件"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版；复试需提交纸质材料",
+        "paperDeadline": "复试时提交，日期另行通知",
+        "note": "网报上传 PDF；复试提交报考登记表及已上传材料"
+      }
+    }
+  },
+  {
+    "id": "zju-med",
+    "name": "浙江大学医学院",
+    "shortName": "浙医",
+    "region": "浙江",
+    "sourceType": "医学院研究生教育",
+    "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/pagem.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 普通招考已核验",
+    "featured": {
+      "scope": "以下仅摘录浙江大学医学院 2027 年普通招考（申请-考核）信息，不展示直博或硕博连读安排。覆盖医学院二级招生单位的学术及专业学位博士；具体方向、导师及计划以官方导师一览表、报名系统和后续通知为准。",
+      "links": [
+        {
+          "type": "招生通知",
+          "label": "2027 医学院博士招生简章",
+          "url": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/pagem.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士导师一览表",
+          "url": "https://cmmgeo.zju.edu.cn/dszg/open/dszgZggs"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 浙江大学博士报名系统",
+          "url": "https://yjsy.zju.edu.cn/zs/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "普通招考第一批：2026 年 10 月 20 日 09:00—11 月 20 日 20:00；第二批拟于 2027 年 4 月上旬开展，仅限非全日制公共卫生专业学位博士"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "原则上须有 1 篇已发表或录用的高质量学术论文（2022 年至报名截止日有效）；科研潜力突出者可按规定申请破格"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 480；亦认可 TEM-8、IELTS、TOEFL 等成绩。经审核可放宽至 CET-6 460，基础学科普通招考博士最低可放宽至 426"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hust-tj",
+    "name": "华中科技大学同济医学院",
+    "shortName": "同济医学院",
+    "region": "湖北",
+    "sourceType": "院校官网",
+    "url": "https://tjm.hust.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "whu-med",
+    "name": "武汉大学医学部",
+    "shortName": "武大医学部",
+    "region": "湖北",
+    "sourceType": "研究生院",
+    "url": "https://gs.whu.edu.cn/zsgz/bszs/a2027n.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 普通招考已发布",
+    "featured": {
+      "scope": "武汉大学研究生院已发布 2027 年博士招生章程、普通招考报名公告、各培养单位普通招考实施细则及招生目录。医学相关培养单位包括泰康医学院（基础医学院）、第一临床学院、第二临床学院、口腔医学院、公共卫生学院、药学院和护理学院；具体专业与资格以培养单位细则为准。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 年博士研究生招生章程",
+          "url": "https://wdyz.whu.edu.cn/info/1008/8153.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 年博士招生目录（含医学单位）",
+          "url": "https://gs.whu.edu.cn/zsgz/bszs/a2027n.htm"
+        },
+        {
+          "type": "培养单位细则",
+          "label": "2027 年普通招考实施细则",
+          "url": "https://wdyz.whu.edu.cn/info/1031/8183.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "武汉大学研究生报考服务系统",
+          "url": "http://yz.whu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 10 月 27 日 09:00 至 11 月 25 日 17:00；普通招考仅此一批，逾期不再受理"
+        },
+        {
+          "label": "报名与材料",
+          "value": "须完成网上缴费方视为报名成功；上传学位学历、研究计划、成绩单、成果与外语证明等材料。临床医学专博须提供住培合格证，口腔医学专博须提供口腔类别医师资格证"
+        },
+        {
+          "label": "外语考试",
+          "value": "非专项计划且不符合外语免试条件的普通招考考生须在报名期内报名；学校外语水平考试暂定于 2026 年 12 月 20 日举行"
+        },
+        {
+          "label": "导师选择",
+          "value": "2027 年普通招考实行申请－考核制，不区分导师报考；拟录取后按师生双向选择确定导师"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版（系统上传）",
+        "paperDeadline": "官方未说明",
+        "note": "上传学历学位、研究计划、成绩单、成果及外语证明等"
+      }
+    }
+  },
+  {
+    "id": "csu-xy",
+    "name": "中南大学湘雅医学院",
+    "shortName": "湘雅",
+    "region": "湖南",
+    "sourceType": "研究生招生网",
+    "url": "https://yz.csu.edu.cn/bszs.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 博士章程及第一批报名已发布",
+    "featured": {
+      "entryHeading": "2027 年普通招考入口",
+      "scope": "中南大学 2027 年博士招生章程及报考注意事项已发布。普通申请考核第一批在 2026 年 12 月报名，第二批预计 2027 年 3—5 月，具体安排另行公告。医学培养单位的专业、导师和附加条件以招生目录及院系通知为准；先前湘雅基础医学院博导资格拟推荐公示仅作导师线索。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 博士章程及报考注意事项",
+          "url": "https://yz.csu.edu.cn/info/1012/1559.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "中南大学博士招生目录入口",
+          "url": "https://yzzyml.csu.edu.cn/"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网上报名系统",
+          "url": "https://yz.chsi.com.cn/bsbm/"
+        },
+        {
+          "type": "导师资格",
+          "label": "湘雅基础医学院 2027 博导资格拟推荐名单",
+          "url": "https://jcyxy.csu.edu.cn/info/1035/7471.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "第一批：2026 年 12 月 10 日 09:00—12 月 30 日 17:00；第二批预计 2027 年 3—5 月，具体时间另行通知"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "报考公告要求提交高水平论文及检索情况等业绩材料；具体评价条件按招生章程及报考单位要求核对"
+        },
+        {
+          "label": "四六级要求",
+          "value": "提交英语四、六级证书或其他外语水平考试成绩证明；具体分数条件按招生章程及报考单位要求核对"
+        }
+      ],
+      "materialSubmission": {
+        "format": "网报上传电子附件；另向二级单位提交申请材料",
+        "paperDeadline": "2027 年 1 月 6 日前交报考单位",
+        "note": "报考单位的收件方式请向该单位核实；网报缴费及信息确认截至 2026 年 12 月 30 日 17:00"
+      }
+    }
+  },
+  {
+    "id": "scu-wc",
+    "name": "四川大学华西医学中心",
+    "shortName": "华西",
+    "region": "四川",
+    "sourceType": "研究生招生网及华西院系官网",
+    "url": "https://yz.scu.edu.cn/",
+    "mentorUrl": "https://yjs.cd120.com/channels/353.html",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 章程及华西院系普通招考细则已发布",
+    "featured": {
+      "entryHeading": "2027 年普通招考入口",
+      "scope": "四川大学 2027 年普通招考采用申请－考核制。此卡的论文、外语及电子材料细节来自华西临床医学院与医学前沿科学中心 2027 年简章；其他华西招生院系须分别核对本单位细则和专业目录，不含直博、硕博连读。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "四川大学 2027 博士招生章程",
+          "url": "https://yz.scu.edu.cn/zsxx/Details/5e211015-7f53-4c99-8f20-12c117723a24"
+        },
+        {
+          "type": "院系细则",
+          "label": "华西临床医学院 2027 普通招考简章",
+          "url": "https://it.wchscu.cn/preview/285/412/8422"
+        },
+        {
+          "type": "院系细则",
+          "label": "医学前沿科学中心 2027 普通招考简章",
+          "url": "https://it.wchscu.cn/preview/285/412/8419"
+        },
+        {
+          "type": "招生目录",
+          "label": "四川大学博士专业目录及导师查询",
+          "url": "https://yz.scu.edu.cn/bszyml/"
+        },
+        {
+          "type": "报名系统",
+          "label": "研招网博士报名信息采集系统",
+          "url": "https://yz.chsi.com.cn/bsbm/"
+        },
+        {
+          "type": "材料系统",
+          "label": "华西临床／医学前沿电子材料系统",
+          "url": "https://stu.wchscu.cn/gsapp/sys/yjszsrzfwapp/bszs/user/login.do"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "普通招考网上报名及缴费：2026 年 11 月 20 日 09:00—12 月 10 日 22:00"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "华西临床：2024 年起见刊，学博须第一作者发表相关国际英文医学期刊论文 ≥1 篇；专博可为相关国际英文或国内重要医学期刊论文 ≥1 篇。医学前沿中心亦要求近 3 年相关第一作者论文，专项及共同第一作者认定见院系原文。"
+        },
+        {
+          "label": "英语要求",
+          "value": "华西临床：CET-4 ≥425，或 TOEFL ≥80、IELTS ≥5.5；医学前沿中心：CET-6 ≥425，或 TOEFL ≥80、IELTS ≥5.5 等，按各院系简章执行。"
+        },
+        {
+          "label": "材料提交",
+          "value": "华西临床报名阶段仅交电子版，2026 年 11 月 24 日—12 月 15 日上传；医学前沿中心 11 月 25 日—12 月 15 日上传。纸质原件保管至拟录取后按通知寄送，纸质截止时间尚未公布。"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版（报名阶段）",
+        "paperDeadline": "拟录取后另行通知",
+        "note": "华西临床电子材料 12 月 15 日截止；医学前沿中心同日截止。纸质原件拟录取后按通知寄送；其他院系以各自细则为准。"
+      }
+    }
+  },
+  {
+    "id": "sysu-zssom",
+    "name": "中山大学中山医学院",
+    "shortName": "中山医",
+    "region": "广东",
+    "sourceType": "学院官网",
+    "url": "https://zssom.sysu.edu.cn/admission",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 博士简章、目录及导师计划已发布",
+    "featured": {
+      "entryHeading": "2027 年申请－考核入口",
+      "scope": "中山大学已发布 2027 年博士研究生招生简章和学科专业目录；中山医学院（广州）此前已发布博士研究生导师招生计划。普通招考实行“申请－考核”程序，医学相关专业、导师计划、材料与附加条件仍须以招生单位的 2027 年具体简章为准。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 博士研究生招生简章",
+          "url": "https://graduate.sysu.edu.cn/zsw/article/547"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士招生学科专业目录",
+          "url": "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-11/2%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E5%8D%9A%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E5%AD%A6%E7%A7%91%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95.pdf"
+        },
+        {
+          "type": "导师计划",
+          "label": "中山医学院 2027 博士导师招生计划",
+          "url": "https://zssom.sysu.edu.cn/article/12296"
+        },
+        {
+          "type": "报名系统",
+          "label": "中山大学博士网上报名系统",
+          "url": "https://enroll.sysu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "第一次报名：2026 年 11 月 23 日 10:00—12 月 20 日 24:00；第二次报名拟于 2027 年 4 月上旬开放，以学校后续公告为准。"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "校级简章未给医学各招生单位设统一论文篇数或影响因子门槛；科研成果与材料评审标准以中山医学院及各附属医院、培养单位的 2027 年简章为准。"
+        },
+        {
+          "label": "四六级要求",
+          "value": "校级简章未公布医学各培养单位统一的四六级分数线；外语能力条件与考核要求以所报招生单位 2027 年简章为准。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "xjtu-med",
+    "name": "西安交通大学医学部",
+    "shortName": "西交医学部",
+    "region": "陕西",
+    "sourceType": "医学部研究生教育",
+    "url": "https://medgs.xjtu.edu.cn/zs/bszs.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 申请-考核已核验",
+    "featured": {
+      "scope": "以下为西安交通大学医学部 2027 年普通招考博士“申请-考核”制实施细则，预计招收学术型 25 人、专业学位 110 人，实际招生人数以最终录取结果为准。",
+      "links": [
+        {
+          "type": "招生细则",
+          "label": "2027 医学部申请-考核实施细则",
+          "url": "https://medgs.xjtu.edu.cn/info/1109/15893.htm"
+        },
+        {
+          "type": "博士招生",
+          "label": "医学部博士招生栏目",
+          "url": "https://medgs.xjtu.edu.cn/zs/bszs.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "https://yzbm.xjtu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "普通招考：2026 年 11 月 4 日—11 月 18 日"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "提交近五年公开发表论文（须附图书馆检索证明）及科研水平证明；未列最低篇数或影响因子门槛"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 460；也认可 TOEFL、IELTS、GRE、TEM-4/8 等简章列明的其他成绩"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ccmu",
+    "name": "首都医科大学",
+    "shortName": "首医",
+    "region": "北京",
+    "sourceType": "研究生招生网",
+    "url": "https://yjsh.ccmu.edu.cn/zsgz/bszs/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 申请-考核已核验",
+    "featured": {
+      "scope": "首都医科大学已发布 2027 年第一批博士“申请-考核”制招生简章、专业目录及少数民族骨干计划博士招生简章；生物医学工程学院已发布本学院申请-考核细则。补充批次拟于 2027 年 4—5 月开展，具体以学校通知为准。",
+      "links": [
+        {
+          "type": "招生通知",
+          "label": "2027 申请-考核博士招生简章",
+          "url": "https://yjsh.ccmu.edu.cn/zsgz/bszs/13361bda670b40ce9234ea7ae77fd7af.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "生物医学工程学院申请-考核简章",
+          "url": "https://bes.ccmu.edu.cn/xwkb_42/a1960bfc726b406f812a4d518456659e.htm"
+        },
+        {
+          "type": "专项计划",
+          "label": "2027 少数民族骨干计划博士招生简章",
+          "url": "https://yjsh.ccmu.edu.cn/zsgz/bszs/61097d7068ad4b2d985db21665ffe6e4.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 申请-考核博士专业目录",
+          "url": "https://yjsh.ccmu.edu.cn/docs/2026-11/820c661b15614230aadc2c4d04aa4f17.pdf"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 普通博士报名系统",
+          "url": "https://zsxt.ccmu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "第一批：2026 年 11 月 6 日 10:00—11 月 23 日 10:00"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "校级简章未列论文发表的统一硬性门槛；各学院可在本单位工作办法中提出补充材料要求"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 425；也认可 TOEFL、GRE、PETS-5、TEM-4、IELTS 等简章列明的其他成绩"
+        }
+      ]
+    }
+  },
+  {
+    "id": "smu",
+    "name": "南方医科大学",
+    "shortName": "南医大",
+    "region": "广东",
+    "sourceType": "研究生招生网",
+    "url": "https://portal.smu.edu.cn/yzw/zsdt.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 全日制博士招生简章已发布",
+    "featured": {
+      "entryHeading": "2027 年申请-考核入口",
+      "scope": "南方医科大学已公布2027年全日制博士招生简章。学术博士与专业博士均有申请-考核方式；具体批次、招生专业和导师计划须等待后续报考公告。此处仅整理全日制申请-考核要求。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 全日制博士研究生招生简章",
+          "url": "https://portal.smu.edu.cn/yzw/info/1002/12571.htm"
+        },
+        {
+          "type": "后续公告",
+          "label": "研究生招生网招生动态",
+          "url": "https://portal.smu.edu.cn/yzw/zsdt.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2027 年申请-考核报考批次及具体截止时间尚未发布；学校将另发报考公告"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "普通非定向申请者无统一发表篇数；以论文作为英语达标依据或报考定向就业者，须满足简章所列署名、分区或科研成果条件"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥425，或 IELTS ≥6、TOEFL ≥80 等简章认可的成绩；也可凭符合要求的英文学术论文证明英语水平"
+        }
+      ],
+      "materialSubmission": {
+        "format": "网报及寄送材料，具体要求待报考公告",
+        "paperDeadline": "待报考公告",
+        "note": "校级简章要求按公告完成报名、寄送材料与缴费；具体批次另行通知"
+      }
+    }
+  },
+  {
+    "id": "cqmu",
+    "name": "重庆医科大学",
+    "shortName": "重医",
+    "region": "重庆",
+    "sourceType": "院校官网",
+    "url": "https://www.cqmu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "njmu",
+    "name": "南京医科大学",
+    "shortName": "南医",
+    "region": "江苏",
+    "sourceType": "研究生招生网",
+    "url": "https://yjszs.njmu.edu.cn/10189/list.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 第二阶段申请-考核报考须知已发布",
+    "featured": {
+      "scope": "南京医科大学 2027 年全日制博士普通招考实行申请-考核。第二阶段网报须知和可报导师目录已公布；部分导师计划已被校内选拔占满，报名前须核对第二阶段目录。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 全日制博士招生简章及目录",
+          "url": "https://yjszs.njmu.edu.cn/2026/1013/c10189a307820/page.htm"
+        },
+        {
+          "type": "报考须知",
+          "label": "2027 第二阶段申请-考核报考须知",
+          "url": "https://yjszs.njmu.edu.cn/2026/1123/c10171a310029/page.htm"
+        },
+        {
+          "type": "导师目录",
+          "label": "2027 第二阶段可报导师及专业目录",
+          "url": "https://yjszs.njmu.edu.cn/_upload/article/files/98/dd/0d5c42d1441aa340c00e7b6fed71/b26ffc1a-59c7-4656-9425-e0376e3b7f85.pdf"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "http://yzks.njmu.edu.cn:8080/logon"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "第二阶段申请-考核：2026 年 11 月 27 日 10:00—12 月 18 日 10:00；网报、上传材料及缴费均须在截止前完成"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "科研成果证明材料（论文、专著、专利等）按个人情况作为附加材料上传；报考条件以招生简章及培养单位细则为准"
+        },
+        {
+          "label": "四六级要求",
+          "value": "需上传英语水平证明；校级简章认可 CET-6 通过或 ≥ 426 等条件，具体按简章核对"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版；原件入学后提交",
+        "paperDeadline": "报考登记表及专家推荐信原件入学后交学院，未公布单独截止日",
+        "note": "报名材料扫描合成 PDF 上传；培养单位可能另有要求"
+      }
+    }
+  },
+  {
+    "id": "tmu",
+    "name": "天津医科大学",
+    "shortName": "天医",
+    "region": "天津",
+    "sourceType": "研究生院",
+    "url": "https://gs.tmu.edu.cn/2026/1110/c3145a90926/page.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 申请－考核已发布",
+    "mentorUrl": "https://gmsadm.tmu.edu.cn/dsfc/home",
+    "featured": {
+      "entryHeading": "2027 年申请－考核入口",
+      "scope": "以下仅展示天津医科大学 2027 年全日制“申请－考核”制博士信息，不展示本科直博或硕博连读。报考仅限招生目录中标有“申请－考核”的导师；学术与专业学位博士均以目录、导师计划和学院审核结果为准。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 年全日制博士招生章程",
+          "url": "https://gs.tmu.edu.cn/2026/1110/c3145a90926/page.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 年专业及导师查询表",
+          "url": "https://gs.tmu.edu.cn/_upload/article/files/ef/27/b56cded64815ae6e5fa2cd5a3e03/affa89e6-a80f-4edf-b777-35b282b88d80.xlsx"
+        },
+        {
+          "type": "报名系统",
+          "label": "天津医科大学博士报名系统",
+          "url": "http://yzbm.tmu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "首次网上报名及材料提交：2026 年 11 月 12 日至 11 月 19 日 17:00；退回修改或补充材料截止 11 月 27 日 11:00"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "未设统一的论文发表数量门槛；如硕士期间已发表论文须上传扫描件，学院审核将综合学习成绩、研究实践、发表文章和获奖等择优确定入围考生"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 425；也认可 TEM-8 合格、TOEFL ≥ 90、GRE（新）≥ 305、IELTS ≥ 6 等章程列明条件"
+        },
+        {
+          "label": "专业学位材料",
+          "value": "临床或口腔医学专业学位博士还须按应届或往届身份提交医师资格与住院医师规范化培训相关证明；具体专业对应要求见招生章程附件"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版（网上提交）",
+        "paperDeadline": "官方未说明",
+        "note": "公告载明首次网上报名及材料提交；补充材料可按要求修改"
+      }
+    }
+  },
+  {
+    "id": "cmu",
+    "name": "中国医科大学",
+    "shortName": "中国医大",
+    "region": "辽宁",
+    "sourceType": "院校官网",
+    "url": "https://www.cmu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "hrbmu",
+    "name": "哈尔滨医科大学",
+    "shortName": "哈医大",
+    "region": "黑龙江",
+    "sourceType": "院校官网",
+    "url": "https://www.hrbmu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "zzu-med",
+    "name": "郑州大学医学院",
+    "shortName": "郑大医学院",
+    "region": "河南",
+    "sourceType": "院校官网",
+    "url": "https://med.zzu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "sdu-qilu",
+    "name": "山东大学齐鲁医学院",
+    "shortName": "齐鲁医学院",
+    "region": "山东",
+    "sourceType": "研究生招生信息网",
+    "url": "https://www.yz.sdu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 博士章程及专业目录已发布",
+    "featured": {
+      "entryHeading": "2027 年普通招考入口",
+      "scope": "山东大学已发布 2027 年博士研究生招生章程与专业目录。普通申请-考核的具体报名时间和齐鲁医学相关招生单位附加条件仍须以学校及院系后续通知为准；导师资格认定通知仅供导师线索参考。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 博士研究生招生章程",
+          "url": "https://www.yz.sdu.edu.cn/info/1022/1508.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士研究生招生专业目录",
+          "url": "https://www.yz.sdu.edu.cn/info/1011/1503.htm"
+        },
+        {
+          "type": "报名平台",
+          "label": "研究生招生管理平台（2027 报名待通知）",
+          "url": "https://yanzhao.sdu.edu.cn/"
+        },
+        {
+          "type": "导师资格",
+          "label": "齐鲁医学院 2027 博导招生资格认定通知",
+          "url": "https://qlyxjxgl.sdu.edu.cn/info/1979/16491.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "校级章程预计 2026 年 12 月或 2027 年 4 月开展申请-考核报名；具体日期、办法及医学招生单位安排另行通知"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "校级章程对按硕士毕业同等学力身份报考者另列科研成果条件；其他申请者须核对医学招生单位及专业目录附加条件"
+        },
+        {
+          "label": "四六级要求",
+          "value": "请核对所报医学招生单位和专业目录的外语要求；校级章程未给出统一四六级分数线"
+        }
+      ],
+      "materialSubmission": {
+        "format": "网报上传电子申请材料；院系另有要求以通知为准",
+        "paperDeadline": "待医学招生单位通知",
+        "note": "校级章程列有科研计划书等材料；具体材料和提交方式以报考单位要求为准"
+      }
+    }
+  },
+  {
+    "id": "jlu-bq",
+    "name": "吉林大学白求恩医学部",
+    "shortName": "白求恩医学部",
+    "region": "吉林",
+    "sourceType": "研究生招生网",
+    "url": "https://yzb.jlu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 多个医学培养单位细则已发布",
+    "featured": {
+      "entryHeading": "2027 年申请－考核入口",
+      "scope": "吉林大学 2027 年全日制博士招生简章覆盖医学学科，基础医学院、公共卫生学院及白求恩口腔医学院已发布申请－考核细则和专业/导师安排。此卡仅展示普通招考/申请－考核信息，不展示本科直博；其他白求恩医学部培养单位仍须以本单位细则为准。",
+      "links": [
+        {
+          "type": "招生通知",
+          "label": "2027 全日制博士招生简章",
+          "url": "https://yzb.jlu.edu.cn/info/1051/3731.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "基础医学院博士招生实施细则",
+          "url": "https://medicine.jlu.edu.cn/info/1022/8471.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "公共卫生学院博士招生实施细则",
+          "url": "https://sph.jlu.edu.cn/info/1146/9901.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "白求恩口腔医学院博士招生实施细则",
+          "url": "https://jdkq.jlu.edu.cn/info/1008/5702.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士专业目录（见简章及院系附件）",
+          "url": "https://yzb.jlu.edu.cn/info/1051/3731.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "吉林大学博士报名入口",
+          "url": "https://yzbbm.jlu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "网上报名及缴费：2026 年 11 月 10 日—25 日；公共卫生学院材料须于 11 月 27 日 11:00 前发送，口腔医学院材料须于 11 月 30 日前上传"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "各单位标准不同：基础医学院要求提交科研工作报告或研究论文；公共卫生学院原则上须符合论文、授权发明专利或突出贡献标准之一，未达标者可按细则以投稿论文参加严格能力考核"
+        },
+        {
+          "label": "四六级要求",
+          "value": "公共卫生学院要求 CET-6 ≥ 425；也认可 TOEFL ≥ 90、IELTS ≥ 6、GRE ≥ 300、TEM-4/8 ≥ 60、WSK（PETS-5）≥ 60 或英语国家/地区学位。其他培养单位以本单位细则为准"
+        },
+        {
+          "label": "专业学位材料",
+          "value": "公共卫生专业学位博士优先公共卫生硕士；非公共卫生背景申请者须有 ≥ 1 年相关工作经历。口腔专业学位博士另须按细则提供口腔医师资格及住院医师规范化培训/临床工作证明"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版（上传；部分单位另行发送）",
+        "paperDeadline": "官方未说明",
+        "note": "口腔医学院要求上传；其他单位以各自实施细则为准"
+      }
+    }
+  },
+  {
+    "id": "suda-med",
+    "name": "苏州大学苏州医学院",
+    "shortName": "苏州医学院",
+    "region": "江苏",
+    "sourceType": "学院官网",
+    "url": "https://jcyx.suda.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 博导上岗申请已发布",
+    "featured": {
+      "entryHeading": "2027 年导师资格信息",
+      "scope": "此条为苏州大学基础医学院（100100 基础医学）2027 年博士生导师上岗招生申请工作通知，反映导师端的资格/上岗安排，不是考生报名或招生简章。",
+      "links": [
+        {
+          "type": "导师资格",
+          "label": "2027 博导上岗招生申请通知",
+          "url": "https://jcyx.suda.edu.cn/ee/34/c14613a716340/page.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "博士生导师上岗申请截至 2026 年 10 月 20 日 16:00；这不是考生博士报名时间"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "该通知面向导师资格自审与上岗申请，不构成考生论文发表要求"
+        },
+        {
+          "label": "四六级要求",
+          "value": "该通知面向导师资格自审与上岗申请，不构成考生英语或四六级要求"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ahmu",
+    "name": "安徽医科大学",
+    "shortName": "安医大",
+    "region": "安徽",
+    "sourceType": "院校官网",
+    "url": "https://www.ahmu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "wmu",
+    "name": "温州医科大学",
+    "shortName": "温医大",
+    "region": "浙江",
+    "sourceType": "院校官网",
+    "url": "https://www.wmu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "gzhmu",
+    "name": "广州医科大学",
+    "shortName": "广医",
+    "region": "广东",
+    "sourceType": "院校官网",
+    "url": "https://www.gzhmu.edu.cn/",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "已登记"
+  },
+  {
+    "id": "fjmu",
+    "name": "福建医科大学",
+    "shortName": "福医大",
+    "region": "福建",
+    "sourceType": "研究生院及学院官网",
+    "url": "https://yjsy.fjmu.edu.cn/2438/list.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 普通招考申请-考核已核验",
+    "featured": {
+      "scope": "已核验 2027 年全日制博士招生简章、专业目录及院系实施细则。普通招考实行申请-考核；网报阶段已经结束，审核通过者仍须按时缴费。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 全日制博士招生简章",
+          "url": "https://yjsy.fjmu.edu.cn/2026/1030/c2437a220983/page.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士专业目录及导师计划",
+          "url": "https://yjsy.fjmu.edu.cn/_upload/article/files/ba/b5/5a823b434fc7af3cde5621f939c8/f108696d-7652-4c57-9a40-6d4c7cd375a4.pdf"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 各学院申请-考核细则",
+          "url": "https://yjsy.fjmu.edu.cn/2026/1106/c2438a221256/page.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "普通招考网上报名：2026 年 11 月 2 日—11 月 18 日；审核通过者于 11 月 23 日—25 日缴费"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "硕士学位报考者无统一最低发表篇数；科研成果纳入资格评审。以学士学位报考者另有论文或成果等同等学力条件"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 通过或 ≥ 425；也接受简章列明的其他英语成绩或高水平英文学术论文"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版",
+        "paperDeadline": "不适用",
+        "note": "申请材料原件扫描后上传网报系统；简章未列纸质寄送要求"
+      }
+    }
+  },
+  {
+    "id": "plamc",
+    "name": "中国人民解放军医学院",
+    "shortName": "解放军医学院",
+    "region": "北京",
+    "sourceType": "研招网院校信息",
+    "url": "https://yz.chsi.com.cn/sch/listYzZyjs--schId-367823%2CcategoryId-692179215.dhtml",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士",
+      "军队/地方计划"
+    ],
+    "status": "已登记 · 军队与地方计划须分别核验"
+  },
+  {
+    "id": "afmu",
+    "name": "空军军医大学",
+    "shortName": "空军军医大",
+    "region": "陕西",
+    "sourceType": "研究生院博士招生",
+    "url": "https://www.fmmu.edu.cn/yjsy/zsjy/bssqsh.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士",
+      "军队/地方计划"
+    ],
+    "status": "2027 博士简章及资格审查已发布",
+    "featured": {
+      "scope": "2027 年全日制博士普通招考，含教育部地方计划与军队计划。本卡列出地方考生要求。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 博士研究生招生简章",
+          "url": "https://www.fmmu.edu.cn/yjsy/info/1057/4420.htm"
+        },
+        {
+          "type": "资格审查",
+          "label": "2027 报名资格审查通知",
+          "url": "https://www.fmmu.edu.cn/yjsy/info/1057/4430.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 11 月 20 日—12 月 5 日；资格审查材料上传：12 月 6 日—18 日"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "地方应届硕士近三年第一作者论著至少 1 篇；地方往届硕士至少 2 篇或符合简章替代条件"
+        },
+        {
+          "label": "四六级要求",
+          "value": "地方考生 CET-6 ≥ 425 或 CET-4 ≥ 525；亦接受简章列明的其他成绩"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版 PDF 上传",
+        "paperDeadline": "不适用",
+        "note": "资格审查材料上传截至 2026 年 12 月 18 日"
+      }
+    }
+  },
+  {
+    "id": "nmmu",
+    "name": "海军军医大学",
+    "shortName": "海军军医大",
+    "region": "上海",
+    "sourceType": "招生信息网",
+    "url": "https://ao.smmu.edu.cn/yjszs/list2.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士",
+      "军队/地方计划"
+    ],
+    "status": "2027 博士章程与目录已发布",
+    "featured": {
+      "entryHeading": "2027 年申请－考核入口",
+      "scope": "海军军医大学已发布 2027 年博士招生章程。普通招考的军队（含文职）与无军籍地方考生均实行申请－考核；本卡仅展示普通招考信息，不展示直博安排。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 博士招生章程",
+          "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士专业目录（含导师简介）",
+          "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+        },
+        {
+          "type": "报名材料",
+          "label": "报名登记表、推荐书与体检表",
+          "url": "https://ao.smmu.edu.cn/2026/1030/c428a5043/page.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "研招网－博士网报（按章程确认时段）",
+          "url": "https://yz.chsi.com.cn/bsbm/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "材料须于 2026 年 12 月 15 日前邮件发送并以 EMS 寄送或送达院系；网上确认：2027 年 1 月 1 日 08:00—1 月 5 日 16:30"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "应届生近三年、往届生近五年须以第一作者（含共同一作前 3 位）发表与报考专业相关的 SCI/EI（非会议）或核心期刊论著 ≥ 1 篇；章程列有高水平成果可免受部分条件限制的情形"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-6 ≥ 425；亦认可 IELTS ≥ 6、TOEFL ≥ 80、GRE ≥ 305、TEM-4 ≥ 60、WSK（PETS-5）合格或英语授课学位经历"
+        },
+        {
+          "label": "导师/计划",
+          "value": "章程附件已公布专业目录及导师简介；目录内导师均可接受无军籍地方考生报名，是否接受以导师考核为准。地方计划预告 83 名，最终以主管部门下达计划为准"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版 + 纸质版",
+        "paperDeadline": "2026 年 12 月 15 日",
+        "note": "材料须邮件发送，并以 EMS 寄送或送达院系"
+      }
+    }
+  },
+  {
+    "id": "amum",
+    "name": "陆军军医大学",
+    "shortName": "陆军军医大",
+    "region": "重庆",
+    "sourceType": "研究生招生网",
+    "url": "https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=24&master=y",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士",
+      "军队/地方计划"
+    ],
+    "status": "2027 博士普通招考信息待核验",
+    "featured": {
+      "scope": "已登记陆军军医大学官方研究生招生入口。截至 2026 年 11 月 22 日，未核实到 2027 年普通招考博士简章、目录及报名时段；军队计划和地方计划须分别查阅官方公告。",
+      "links": [
+        {
+          "type": "官方入口",
+          "label": "研究生招生官方栏目",
+          "url": "https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=24&master=y"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2027 年普通招考报名时间待官方公布"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "2027 年普通招考要求待官方公布"
+        },
+        {
+          "label": "四六级要求",
+          "value": "2027 年普通招考要求待官方公布"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tongji-med",
+    "name": "同济大学医学院",
+    "shortName": "同济医学院",
+    "region": "上海",
+    "sourceType": "医学院博士招生",
+    "url": "https://med.tongji.edu.cn/yjsjx/zsxx1/bszs.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 医学院申请-考核实施办法已发布",
+    "featured": {
+      "entryHeading": "2027 年申请－考核入口",
+      "scope": "同济大学已发布 2027 年博士招生章程、专业目录和网报公告；医学院于 11 月 24 日发布申请-考核实施办法。医学报考条件及材料以医学院原文为准。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 博士研究生招生章程",
+          "url": "https://yz.tongji.edu.cn/info/1017/4290.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士专业目录（按学院排序）",
+          "url": "https://yzbm.tongji.edu.cn/zsml/bszsml/index/2027"
+        },
+        {
+          "type": "网报公告",
+          "label": "2027 博士生网报公告",
+          "url": "https://yz.tongji.edu.cn/info/1011/4291.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士报考服务系统",
+          "url": "https://yzbm.tongji.edu.cn/logon"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 医学院申请-考核实施办法",
+          "url": "https://med.tongji.edu.cn/info/1324/14453.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "秋季入学申请－考核制第一批：2026 年 11 月 17 日 08:00—12 月 23 日 17:00；具体报名时间以医学院或口腔医学院细则为准。学校后续或酌情开放第二批。"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "校级网报公告未对医学考生设置统一的论文发表篇数或影响因子门槛；须按所报培养单位“申请－考核”实施办法提交科研成果及相关材料。"
+        },
+        {
+          "label": "四六级要求",
+          "value": "医学院 2027 年实施办法已发布；英语要求请以院系细则原文核对。"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ncu-jxmed",
+    "name": "南昌大学江西医学院",
+    "shortName": "南昌医学院",
+    "region": "江西",
+    "sourceType": "研究生院及基础医学院",
+    "url": "https://yjsy.ncu.edu.cn/zsgz/bszs.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 第一批申请-考核已核验",
+    "mentorUrl": "https://sbms.ncu.edu.cn/szdw/dsjs/index.htm",
+    "featured": {
+      "scope": "已核验南昌大学 2027 年博士招生章程、第一批次通知及基础医学院细则。此处报名与纸质材料日期针对基础医学院；其他医学培养单位以各学院公告为准。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 博士研究生招生章程",
+          "url": "https://yjsy.ncu.edu.cn/info/1171/47956.htm"
+        },
+        {
+          "type": "批次通知",
+          "label": "2027 第一批次博士招生通知",
+          "url": "https://yjsy.ncu.edu.cn/info/1191/47996.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 基础医学院第一批招生通知及导师计划",
+          "url": "https://sbms.ncu.edu.cn/tzgg/f53de03853b146a09b6050e400200b68.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 第一批全日制博士招生目录",
+          "url": "https://yjsy.ncu.edu.cn/nanchangdaxue2027niandiyipiciquanrizhiboshiyanjiushengzhaoshengmulu.pdf"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士报考服务系统",
+          "url": "https://gsas.ncu.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "基础医学院第一批：2026 年 11 月 12 日—12 月 10 日；其他学院见各自细则"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "提交公开发表论文、专著等成果证明（如有）；基础医学院通知未列统一最低发表篇数"
+        },
+        {
+          "label": "四六级要求",
+          "value": "可提交 CET-4、CET-6、TOEFL 或 IELTS 成绩；未达基础医学申请-考核英语要求者需参加校内英语测试"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版和纸质版",
+        "paperDeadline": "基础医学院：2026 年 12 月 10 日 17:00 前现场送达；邮寄以 12 月 10 日邮戳为准",
+        "note": "网报上传 PDF；纸质材料送交或邮寄基础医学院"
+      }
+    }
+  },
+  {
+    "id": "xmu-med",
+    "name": "厦门大学医学院",
+    "shortName": "厦大医学院",
+    "region": "福建",
+    "sourceType": "医学院博士招生",
+    "url": "https://med.xmu.edu.cn/yjspy/sbszs.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 申请-考核已核验",
+    "featured": {
+      "entryHeading": "2027 年申请-考核入口",
+      "scope": "已核验厦门大学医学院 2027 年“医学科学家”项目申请-考核办法。该项目面向符合其临床医学专业型硕士背景等条件的申请人；全校普通招考的报名和材料要求仍以厦门大学招生网及医学院后续公告为准。",
+      "links": [
+        {
+          "type": "招生通知",
+          "label": "2027 医学科学家项目申请-考核办法",
+          "url": "https://med.xmu.edu.cn/info/1232/70473.htm"
+        },
+        {
+          "type": "招生简章",
+          "label": "2027 博士研究生招生章程",
+          "url": "https://zs.xmu.edu.cn/info/1174/37262.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "https://bsbm.xmu.edu.cn"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "项目报名时间",
+          "value": "医学科学家项目：2026 年 9 月 30 日—10 月 20 日；全校普通招考网报：2026 年 11 月 15 日—12 月 5 日 17:00"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "医学科学家项目不要求申请人具有实验室科研经历；其他医学博士项目的成果要求以各单位选拔办法为准"
+        },
+        {
+          "label": "四六级要求",
+          "value": "医学科学家项目：CET-4 ≥ 425；或 TOEFL iBT ≥ 90、IELTS ≥ 6.0 等同等英语成绩"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nju-med",
+    "name": "南京大学医学院",
+    "shortName": "南大医学院",
+    "region": "江苏",
+    "sourceType": "校研招网及医学院",
+    "url": "https://med.nju.edu.cn/zsxx/list.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 普通招考及医学院细则已发布",
+    "mentorUrl": "https://med.nju.edu.cn/10880/list.htm",
+    "featured": {
+      "scope": "南京大学已发布 2027 年博士招生章程、目录和普通招考网报须知；医学院分别发布基础医学／生物与医药、临床医学／口腔医学申请-考核细则。材料寄送和分专业条件须按对应医学院细则核对。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 博士研究生招生章程",
+          "url": "https://yzb.nju.edu.cn/f7/95/c47864a849813/page.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博士研究生招生目录",
+          "url": "https://yzb.nju.edu.cn/f7/af/c47864a849839/page.htm"
+        },
+        {
+          "type": "网报须知",
+          "label": "2027 普通招考网上报名须知",
+          "url": "https://yzb.nju.edu.cn/f7/98/c47865a849816/page.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 基础医学／生物与医药申请-考核",
+          "url": "https://med.nju.edu.cn/f7/ea/c40983a849898/page.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 临床／口腔医学申请-考核",
+          "url": "https://med.nju.edu.cn/f7/e9/c40983a849897/page.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "https://gs.nju.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "普通招考网上报名：2026 年 11 月 25 日—12 月 28 日 17:00；医学院材料要求及截止时间以对应细则为准"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "按医学院对应申请-考核细则提交科研成果；暂不概括为全院统一发表门槛"
+        },
+        {
+          "label": "四六级要求",
+          "value": "按基础医学／生物与医药或临床／口腔医学对应细则核对，暂不概括为全院统一分数线"
+        }
+      ],
+      "materialSubmission": {
+        "format": "以医学院细则为准",
+        "paperDeadline": "院系纸质材料截止时间待核验",
+        "note": "先完成校级网报；院系提交方式以对应实施细则为准"
+      }
+    }
+  },
+  {
+    "id": "ucas-med",
+    "name": "中国科学院大学医学院",
+    "shortName": "国科大医学院",
+    "region": "北京",
+    "sourceType": "国科大招生信息网",
+    "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8020022027",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 普通招考网报已发布",
+    "featured": {
+      "entryHeading": "2027 年普通招考入口",
+      "scope": "国科大2027年秋季入学普通招考实行网上报名，除少数民族骨干计划外实行申请-考核。各医学相关研究所或院系可能提前截止，应核对报考单位与导师公告。",
+      "links": [
+        {
+          "type": "网报公告",
+          "label": "2027 秋季入学博士网上报名公告",
+          "url": "https://admission.ucas.edu.cn/ShowArticle/Article/94e6b364-4d3b-4e7c-9eea-37bb18b5ace0/06333290-2fbe-4df7-8289-8458630d6b1d"
+        },
+        {
+          "type": "报名系统",
+          "label": "中国科学院大学招生信息网",
+          "url": "https://admission.ucas.ac.cn/"
+        },
+        {
+          "type": "招生单位",
+          "label": "医学相关招生单位目录",
+          "url": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8020022027"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 12 月 7 日—2027 年 1 月 8 日；部分单位提前结束，以报考研究所或院系公告为准"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "按报考研究所、院系和导师的申请-考核要求核对；校级网报公告未列统一发表篇数"
+        },
+        {
+          "label": "四六级要求",
+          "value": "按报考研究所或院系具体要求核对；校级网报公告未列统一四六级分数线"
+        }
+      ],
+      "materialSubmission": {
+        "format": "网上报名 + 纸质材料邮寄或送交报考单位",
+        "paperDeadline": "2027 年 1 月 18 日前；单位提前截止则从其规定",
+        "note": "纸质材料寄报考研究所或院系，不寄国科大招生办公室"
+      }
+    }
+  },
+  {
+    "id": "ustc-med",
+    "name": "中国科学技术大学生命科学与医学部",
+    "shortName": "中科大生命医学院",
+    "region": "安徽",
+    "sourceType": "研究生招生在线",
+    "url": "https://yz.ustc.edu.cn/column/new/2/179?num=2",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士",
+      "生命医学"
+    ],
+    "status": "已登记 · 2027 普通招考待核验"
+  },
+  {
+    "id": "tju-med",
+    "name": "天津大学医学院",
+    "shortName": "天大医学院",
+    "region": "天津",
+    "sourceType": "研究生招生网",
+    "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士",
+      "生命医学"
+    ],
+    "status": "2027 医学院普通招考办法已核验",
+    "featured": {
+      "scope": "医学院 2027 年学术型博士普通招考实行申请—审核，含临床医学和生物医学工程等专业。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 学术型博士招生简章",
+          "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 医学院博士招生办法",
+          "url": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/W020261008560469326865.pdf"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 博导及专业目录",
+          "url": "http://bszs.tju.edu.cn//bszs/zsds"
+        },
+        {
+          "type": "报名系统",
+          "label": "统招博士报名系统",
+          "url": "https://bszs.tju.edu.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "第一阶段：2026 年 10 月 12 日—12 月 31 日 12:00；第二阶段：2027 年 3 月 1 日—4 月 9 日 12:00；学院批次以官方通知为准"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "评审代表性论文、专利和获奖；硕士学位报考者未列统一最低篇数；临床医学学博不接受同等学力"
+        },
+        {
+          "label": "四六级要求",
+          "value": "临床医学学博须 CET-6 ≥ 425，或托福 ≥ 80、雅思 ≥ 6 等替代条件"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版上传，现场确认纸质材料",
+        "paperDeadline": "现场确认时间待通知",
+        "note": "初审上传 PDF，通过后携原件及复印件现场确认"
+      }
+    },
+    "mentorUrl": "http://bszs.tju.edu.cn//bszs/zsds"
+  },
+  {
+    "id": "nankai-med",
+    "name": "南开大学医学院",
+    "shortName": "南开医学院",
+    "region": "天津",
+    "sourceType": "医学院博士招生",
+    "url": "https://medical.nankai.edu.cn/6633/list.htm",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 申请-考核已核验",
+    "featured": {
+      "entryHeading": "2027 年申请-考核入口",
+      "scope": "已核验南开大学医学院 2027 年临床医学、口腔医学博士专业学位申请-考核细则。医学院还发布了学术学位博士相关细则，具体专业、导师、材料条件以对应院系通知及学校目录为准。",
+      "links": [
+        {
+          "type": "院系细则",
+          "label": "2027 临床/口腔专业博士申请-考核细则",
+          "url": "https://medical.nankai.edu.cn/2026/1103/c6633a605887/page.htm"
+        },
+        {
+          "type": "招生目录",
+          "label": "2027 医学院博士招生专业目录",
+          "url": "https://yzb.nankai.edu.cn/2026/1029/c2967a605429/page.htm"
+        },
+        {
+          "type": "报名通知",
+          "label": "2027 博士网上报名通知",
+          "url": "https://graduate.nankai.edu.cn/_t3/2026/1104/c83a605998/page.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "第一批：2026 年 11 月 5 日—11 月 15 日；第二批：2027 年 4 月 1 日—4 月 20 日"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "以临床医学、口腔医学专业博士对应细则和报考导师要求为准"
+        },
+        {
+          "label": "四六级要求",
+          "value": "以南开大学 2027 年博士招生简章及医学院对应细则为准"
+        }
+      ]
+    }
+  },
+  {
+    "id": "lzu-med",
+    "name": "兰州大学医学部",
+    "shortName": "兰大医学部",
+    "region": "甘肃",
+    "sourceType": "研究生招生网及基础医学院",
+    "url": "https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2026/1111/340084.html",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "fields": [
+      "医学博士"
+    ],
+    "status": "2027 基础医学院申请-考核已核验",
+    "mentorUrl": "https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2024/1105/287791.html",
+    "featured": {
+      "scope": "已核验兰州大学基础医学院 2027 年普通招考申请-考核实施方案及招生导师介绍。本卡日期仅适用于基础医学院第一批；其他医学学院按各自细则。",
+      "links": [
+        {
+          "type": "招生章程",
+          "label": "2027 兰州大学博士招生章程",
+          "url": "https://yz.lzu.edu.cn/boshishengzhaosheng/boshijianzhang/2026/1104/339720.html"
+        },
+        {
+          "type": "院系细则",
+          "label": "2027 基础医学院申请-考核实施方案",
+          "url": "https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2026/1111/340084.html"
+        },
+        {
+          "type": "导师计划",
+          "label": "基础医学院博士招生专业及导师",
+          "url": "https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2024/1105/287791.html"
+        },
+        {
+          "type": "报名系统",
+          "label": "2027 博士网报入口",
+          "url": "https://yjszs.lzu.edu.cn/lzubsbm/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "基础医学院第一批：2026 年 11 月 20 日 09:00—12 月 20 日 17:00；补充批次视剩余计划另行公告"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "按个人实际情况提交代表性论文、专著、专利等科研成果；基础医学院方案未设统一最低发表篇数"
+        },
+        {
+          "label": "四六级要求",
+          "value": "可提交 CET-4、CET-6、TOEFL、IELTS、GRE 等外语能力证明；方案未列统一分数门槛"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版；现场确认核验纸质材料",
+        "paperDeadline": "现场确认预计 2027 年 1 月上旬，具体日期另行通知",
+        "note": "网报阶段上传电子材料；现场确认携带原件及复印件"
+      }
+    }
+  }
 ]
