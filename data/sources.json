@@ -1180,7 +1180,41 @@
     "fields": [
       "医学博士"
     ],
-    "status": "已登记"
+    "status": "2027 申请-考核简章已发布",
+    "featured": {
+      "scope": "2027 全日制学术及临床医学专业博士申请-考核；不含直博、硕博连读。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 博士招生简章",
+          "url": "https://yjs.gzhmu.edu.cn/info/1003/44702.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "研招网博士报名",
+          "url": "https://yz.chsi.com.cn/bsbm/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 12 月 22 日—2027 年 1 月 10 日；电子材料同期提交"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "校级简章未设统一最低篇数；提交科研成果，院系负责资格初审"
+        },
+        {
+          "label": "四六级要求",
+          "value": "CET-4 通过或 ≥ 425；也认可托福 ≥ 80、雅思 ≥ 6.0 等条件"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版；纸质按报考单位要求",
+        "paperDeadline": "各报考单位另行要求",
+        "note": "材料扫描为一个 PDF，按导师所在单位指定邮箱或网址提交"
+      }
+    }
   },
   {
     "id": "fjmu",
@@ -1252,7 +1286,41 @@
       "医学博士",
       "军队/地方计划"
     ],
-    "status": "已登记 · 军队与地方计划须分别核验"
+    "status": "2027 申请-考核简章已发布",
+    "featured": {
+      "scope": "解放军总医院官方账号发布 2027 年博士申请-考核简章；军队和地方计划分别招生。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 博士招生简章（总医院官微）",
+          "url": "https://mp.weixin.qq.com/s/5cpAdv8yEECDOlN3BxGP-Q"
+        },
+        {
+          "type": "招生栏目",
+          "label": "解放军总医院研究生院",
+          "url": "https://www.301graduate.mil.cn/"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 12 月 1 日—12 月 20 日"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "近三年一作相关 SCI/EI 或核心期刊论著 1 篇等；中西医结合专业要求 2 篇，具体以简章为准"
+        },
+        {
+          "label": "四六级要求",
+          "value": "须提交英语水平证明并参加全国医学博士外语统一考试；简章未列统一四六级分数线"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版 + 纸质版邮寄",
+        "paperDeadline": "2026 年 12 月 31 日前寄出",
+        "note": "申请材料须寄出并将电子版发送至研究生院指定邮箱"
+      }
+    }
   },
   {
     "id": "afmu",
@@ -1386,7 +1454,41 @@
       "医学博士",
       "军队/地方计划"
     ],
-    "status": "已登记 · 2027 普通招考信息待核验"
+    "status": "2027 博士申请-考核简章已发布",
+    "featured": {
+      "scope": "地方与军队计划分别招生；本卡仅概括普通申请-考核，军队直读不纳入。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 博士招生简章（大学官微）",
+          "url": "https://mp.weixin.qq.com/s/0cMq7UMJux5cy4qvfZf63g"
+        },
+        {
+          "type": "招生栏目",
+          "label": "大学招生就业网",
+          "url": "https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=24&master=y"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 11 月 26 日—12 月 15 日"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "须符合简章科研条件之一；学术型硕士通常要求一作或通讯论著 1 篇等，专业型硕士另有要求"
+        },
+        {
+          "label": "四六级要求",
+          "value": "须参加全国医学博士外语（英语）统一考试；符合绿色通道条件者免考"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版上传 + 纸质版 EMS 邮寄",
+        "paperDeadline": "2026 年 12 月 20 日前寄达",
+        "note": "纸质报名登记表、信息简表等须寄达大学研究生院"
+      }
+    }
   },
   {
     "id": "tongji-med",
@@ -1708,7 +1810,52 @@
       "医学博士",
       "生命医学"
     ],
-    "status": "已登记 · 2027 普通招考待核验"
+    "status": "2027 博士简章及网报通告已发布",
+    "featured": {
+      "scope": "学校普通招考实行申请-考核；医学相关专业及导师、截止时间以具体招生学院办法为准。",
+      "links": [
+        {
+          "type": "招生简章",
+          "label": "2027 博士招生简章",
+          "url": "https://yz.ustc.edu.cn/static/upload/article/file/1796888342706/d8be1c140b15418d9121397c46d1510c.pdf"
+        },
+        {
+          "type": "网报通告",
+          "label": "2027 博士网上报名通告",
+          "url": "https://yz.ustc.edu.cn/article/2865/182"
+        },
+        {
+          "type": "导师名单",
+          "label": "2027 招生导师名单",
+          "url": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027"
+        },
+        {
+          "type": "报名系统",
+          "label": "研究生报考服务系统",
+          "url": "https://xspt.ustc.edu.cn"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 12 月 14 日起各院系陆续开放；截止时间依具体招生学院通知"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "按报考学院申请-考核实施办法；校级网报通告未设统一发表篇数"
+        },
+        {
+          "label": "四六级要求",
+          "value": "按报考学院实施办法；校级网报通告未列统一分数线"
+        }
+      ],
+      "materialSubmission": {
+        "format": "报考服务系统提交",
+        "paperDeadline": "按学院通知",
+        "note": "材料要求与考核安排以招生学院办法为准"
+      }
+    },
+    "mentorUrl": "https://xspt.ustc.edu.cn/zsml/bszsml/index/2027"
   },
   {
     "id": "tju-med",
