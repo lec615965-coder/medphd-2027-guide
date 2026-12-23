@@ -915,7 +915,7 @@
     "shortName": "中国医大",
     "region": "辽宁",
     "sourceType": "院校官网",
-    "url": "https://www.cmu.edu.cn/",
+    "url": "https://www.cmu.edu.cn/cmuyjs/zsxx/tkbs.htm",
     "degreeTypes": [
       "学术博士",
       "专业博士"
@@ -923,7 +923,47 @@
     "fields": [
       "医学博士"
     ],
-    "status": "已登记"
+    "status": "2027 申请-考核报名通知已发布",
+    "mentorUrl": "https://cmu.teacher.360eol.com/",
+    "featured": {
+      "scope": "2027 年全日制博士申请-考核报名通知；本卡不包含硕博连读。临床医学、口腔医学专业博士还须符合执医及规培条件。",
+      "links": [
+        {
+          "type": "报名通知",
+          "label": "2027 博士申请-考核通知",
+          "url": "https://www.cmu.edu.cn/cmuyjs/info/1901/9904.htm"
+        },
+        {
+          "type": "招生计划",
+          "label": "2027 拟招生计划（通知附件）",
+          "url": "https://www.cmu.edu.cn/cmuyjs/info/1901/9904.htm"
+        },
+        {
+          "type": "报名系统",
+          "label": "中国医科大学博士招生管理系统入口",
+          "url": "https://www.cmu.edu.cn/cmuyjs/info/1901/9904.htm"
+        }
+      ],
+      "requirements": [
+        {
+          "label": "报名时间",
+          "value": "2026 年 12 月 15 日—12 月 27 日"
+        },
+        {
+          "label": "论文发表要求",
+          "value": "校级申请-考核通知要求提交硕士论文及学术水平材料，未列统一最低发表篇数；以招生计划和院系细则为准"
+        },
+        {
+          "label": "四六级要求",
+          "value": "该申请-考核通知未列统一四六级分数线；需核对院系及报考专业要求"
+        }
+      ],
+      "materialSubmission": {
+        "format": "电子版上传，综合考核携带纸质版",
+        "paperDeadline": "综合考核时间以考核小组通知为准",
+        "note": "报名材料合并 PDF 上传学校系统；综合考核时携纸质申请材料"
+      }
+    }
   },
   {
     "id": "hrbmu",
