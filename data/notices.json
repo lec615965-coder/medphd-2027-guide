@@ -1,5 +1,19 @@
 [
   {
+    "id": "cmu-2027-application-assessment",
+    "sourceId": "cmu",
+    "title": "关于开展中国医科大学2027年博士研究生“申请-考核”制招生的通知",
+    "summary": "申请-考核报名及电子材料上传：2026年12月15日至27日；通过资格审查者参加材料评审和综合考核。",
+    "publishedAt": "2026-12-15",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士申请-考核报名",
+    "url": "https://www.cmu.edu.cn/cmuyjs/info/1901/9904.htm"
+  },
+  {
     "id": "plamc-2027-charter",
     "sourceId": "plamc",
     "title": "解放军医学院2027年博士研究生招生简章",
