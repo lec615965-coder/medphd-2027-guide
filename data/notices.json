@@ -1,5 +1,61 @@
 [
   {
+    "id": "plamc-2027-charter",
+    "sourceId": "plamc",
+    "title": "解放军医学院2027年博士研究生招生简章",
+    "summary": "申请-考核网报2026年12月1日至20日；纸质材料12月31日前寄出并提交电子版。",
+    "publishedAt": "2026-11-20",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生简章",
+    "url": "https://mp.weixin.qq.com/s/5cpAdv8yEECDOlN3BxGP-Q"
+  },
+  {
+    "id": "ustc-2027-online-registration",
+    "sourceId": "ustc-med",
+    "title": "中国科大2027年博士学位研究生招生网上报名通告",
+    "summary": "普通招考实行申请-考核；2026年12月14日起各招生学院陆续开放报名，截止时间由学院确定。",
+    "publishedAt": "2026-12-14",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生简章",
+    "url": "https://yz.ustc.edu.cn/article/2865/182"
+  },
+  {
+    "id": "amum-2027-charter",
+    "sourceId": "amum",
+    "title": "陆军军医大学（第三军医大学）2027年博士研究生招生简章",
+    "summary": "申请-考核网报2026年11月26日至12月15日；纸质材料12月20日前寄达。",
+    "publishedAt": "2026-11-20",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生简章",
+    "url": "https://mp.weixin.qq.com/s/0cMq7UMJux5cy4qvfZf63g"
+  },
+  {
+    "id": "gzhmu-2027-charter",
+    "sourceId": "gzhmu",
+    "title": "广州医科大学2027年博士研究生招生简章",
+    "summary": "申请-考核网报及电子材料提交均为2026年12月22日至2027年1月10日。",
+    "publishedAt": "2026-12-22",
+    "degreeType": "学术博士 · 专业博士",
+    "degreeTypes": [
+      "学术博士",
+      "专业博士"
+    ],
+    "field": "博士招生简章",
+    "url": "https://yjs.gzhmu.edu.cn/info/1003/44702.htm"
+  },
+  {
     "id": "tju-med-2027-admissions-method",
     "sourceId": "tju-med",
     "title": "天津大学医学院2027年博士学位研究生招生办法",
