@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:48:36.279Z",
+  "updatedAt": "2027-01-02T07:24:59.465Z",
   "sources": {
     "pumch": {
       "hash": "3433798f6012b125f6cf806561af5387f42a8e6d94586b349ad35c5c5db441a3",
       "title": "北京协和医学院-研究生招生网",
       "sourceUrl": "https://graduate.pumc.edu.cn/zsw/",
       "resolvedUrl": "https://graduate.pumc.edu.cn/zsw/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
       "status": "unchanged"
     },
     "bjmu": {
@@ -16,8 +16,8 @@
       "title": "北京大学研究生院医学部分院",
       "sourceUrl": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/",
       "resolvedUrl": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
       "status": "unchanged"
     },
     "tsinghua-med": {
@@ -25,16 +25,16 @@
       "title": "简章目录-清华研究生招生网",
       "sourceUrl": "https://yz.tsinghua.edu.cn/zsxx/bszs/jzml.htm",
       "resolvedUrl": "https://yz.tsinghua.edu.cn/zsxx/bszs/jzml.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
-      "status": "changed"
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
+      "status": "unchanged"
     },
     "fudan-shmc": {
       "hash": "3939855e08a1aa37bc6c13174fafe500f3ee8fd380d83e9e94e984795de18781",
       "title": "博士招生",
       "sourceUrl": "https://gsao.fudan.edu.cn/15005/list.htm",
       "resolvedUrl": "https://gsao.fudan.edu.cn/15005/list.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-19T05:52:03.133Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -44,7 +44,7 @@
       "title": "博士招生-上海交通大学医学院研究生院网站",
       "sourceUrl": "https://www.shsmu.edu.cn/yjsy/zsgz1/zssy/bszs.htm",
       "resolvedUrl": "https://www.shsmu.edu.cn/yjsy/zsgz1/zssy/bszs.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -54,14 +54,14 @@
       "title": "浙江大学医学院2027年博士研究生招生简章",
       "sourceUrl": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/pagem.htm",
       "resolvedUrl": "http://www.cmm.zju.edu.cn/2026/1016/c58749a3215424/pagem.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
     "hust-tj": {
       "sourceUrl": "https://tjm.hust.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
@@ -70,7 +70,7 @@
       "title": "2027年-武汉大学研究生院",
       "sourceUrl": "https://gs.whu.edu.cn/zsgz/bszs/a2027n.htm",
       "resolvedUrl": "https://gs.whu.edu.cn/zsgz/bszs/a2027n.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-06T08:26:27.690Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -80,8 +80,8 @@
       "title": "博士招生-中南大学研究生招生网站",
       "sourceUrl": "https://yz.csu.edu.cn/bszs.htm",
       "resolvedUrl": "https://yz.csu.edu.cn/bszs.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
       "status": "unchanged"
     },
     "scu-wc": {
@@ -89,7 +89,7 @@
       "title": "首页_四川大学研究生招生信息网",
       "sourceUrl": "https://yz.scu.edu.cn/",
       "resolvedUrl": "https://yz.scu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -99,7 +99,7 @@
       "title": "招生信息 | 中山医学院",
       "sourceUrl": "https://zssom.sysu.edu.cn/admission",
       "resolvedUrl": "https://zssom.sysu.edu.cn/admission",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -109,16 +109,16 @@
       "title": "博士招生-人才培养处研究生教育",
       "sourceUrl": "https://medgs.xjtu.edu.cn/zs/bszs.htm",
       "resolvedUrl": "https://medgs.xjtu.edu.cn/zs/bszs.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
-      "status": "changed"
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
+      "status": "unchanged"
     },
     "ccmu": {
       "hash": "1fd2b94e0d39b261fd7c1c8c1a42a9c8b55ba405cefec882bbd39b8f0564b370",
       "title": "首都医科大学研究生院",
       "sourceUrl": "https://yjsh.ccmu.edu.cn/zsgz/bszs/",
       "resolvedUrl": "https://yjsh.ccmu.edu.cn/zsgz/bszs/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -128,40 +128,39 @@
       "title": "招生动态-南方医科大学研究生招生网",
       "sourceUrl": "https://portal.smu.edu.cn/yzw/zsdt.htm",
       "resolvedUrl": "https://portal.smu.edu.cn/yzw/zsdt.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-31T07:35:57.767Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
     "cqmu": {
-      "hash": "fc130b09fc94676601d6793ef9bcd65f7117f0cfabaa03c697e8d048079765fc",
+      "hash": "01309ed0a54df5327766a4afdd22d2d9961466faf72718ea10a1ac595058439e",
       "title": "重庆医科大学",
       "sourceUrl": "https://www.cqmu.edu.cn/",
       "resolvedUrl": "https://www.cqmu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2026-12-31T07:35:57.767Z",
-      "status": "failed",
-      "lastError": "fetch failed"
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
+      "status": "changed"
     },
     "njmu": {
       "hash": "ec71504d70c46fae2927cfd140591708e7379676478a59b5e7a8fc87b8e3765f",
       "title": "招生简章",
       "sourceUrl": "https://yjszs.njmu.edu.cn/10189/list.htm",
       "resolvedUrl": "https://yjszs.njmu.edu.cn/10189/list.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
     "tmu": {
       "sourceUrl": "https://gs.tmu.edu.cn/2026/1110/c3145a90926/page.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
     "cmu": {
       "sourceUrl": "https://www.cmu.edu.cn/cmuyjs/zsxx/tkbs.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
@@ -170,14 +169,14 @@
       "title": "哈尔滨医科大学",
       "sourceUrl": "https://www.hrbmu.edu.cn/",
       "resolvedUrl": "https://www.hrbmu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
     "zzu-med": {
       "sourceUrl": "https://med.zzu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
@@ -186,7 +185,7 @@
       "title": "山东大学齐鲁医学院教学管理办公室/学科与发展规划办公室",
       "sourceUrl": "https://www.yz.sdu.edu.cn/",
       "resolvedUrl": "https://qlyxjxgl.sdu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-06T08:26:27.690Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -196,7 +195,7 @@
       "title": "吉林大学研究生招生信息网",
       "sourceUrl": "https://yzb.jlu.edu.cn/",
       "resolvedUrl": "https://yzb.jlu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -206,16 +205,16 @@
       "title": "基础医学院",
       "sourceUrl": "https://jcyx.suda.edu.cn/",
       "resolvedUrl": "https://jcyx.suda.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
-      "status": "changed"
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
+      "status": "unchanged"
     },
     "ahmu": {
       "hash": "29c7b95b95de3227fb86fbbb4058fe8e330c7f8d15f23f3e25bc058f0b3a194f",
       "title": "安徽医科大学",
       "sourceUrl": "https://www.ahmu.edu.cn/",
       "resolvedUrl": "https://www.ahmu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -225,7 +224,7 @@
       "title": "温州医科大学",
       "sourceUrl": "https://www.wmu.edu.cn/",
       "resolvedUrl": "https://www.wmu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-31T07:35:57.767Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -235,7 +234,7 @@
       "title": "广州医科大学",
       "sourceUrl": "https://www.gzhmu.edu.cn/",
       "resolvedUrl": "https://www.gzhmu.edu.cn/",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-31T07:35:57.767Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -251,7 +250,7 @@
     },
     "fjmu": {
       "sourceUrl": "https://yjsy.fjmu.edu.cn/2438/list.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
@@ -276,16 +275,16 @@
       "title": "解放军医学院_院校信息_中国研究生招生信息网",
       "sourceUrl": "https://yz.chsi.com.cn/sch/listYzZyjs--schId-367823%2CcategoryId-692179215.dhtml",
       "resolvedUrl": "https://yz.chsi.com.cn/sch/listYzZyjs--schId-367823%2CcategoryId-692179215.dhtml",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
-      "status": "changed"
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
+      "status": "unchanged"
     },
     "afmu": {
       "hash": "dd92edbfb37f08cf52611faa4259c72d83c80ed6235bf274d7417bd3cf6aa518",
       "title": "博士申请审核-空军军医大学研究生院",
       "sourceUrl": "https://www.fmmu.edu.cn/yjsy/zsjy/bssqsh.htm",
       "resolvedUrl": "https://www.fmmu.edu.cn/yjsy/zsjy/bssqsh.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -295,14 +294,14 @@
       "title": "研究生招生",
       "sourceUrl": "https://ao.smmu.edu.cn/yjszs/list2.htm",
       "resolvedUrl": "https://ao.smmu.edu.cn/yjszs/list2.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-11-24T10:36:25.851Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
     "amum": {
       "sourceUrl": "https://zs.tmmu.edu.cn/zsjy/ziye.aspx?id=24&master=y",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "status": "failed",
       "lastError": "fetch failed"
     },
@@ -311,7 +310,7 @@
       "title": "博士招生-医学院",
       "sourceUrl": "https://med.tongji.edu.cn/yjsjx/zsxx1/bszs.htm",
       "resolvedUrl": "https://med.tongji.edu.cn/yjsjx/zsxx1/bszs.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-11-16T01:06:48.703Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -321,7 +320,7 @@
       "title": "博士招生-南昌大学研究生院",
       "sourceUrl": "https://yjsy.ncu.edu.cn/zsgz/bszs.htm",
       "resolvedUrl": "https://yjsy.ncu.edu.cn/zsgz/bszs.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-31T07:35:57.767Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -331,7 +330,7 @@
       "title": "硕博士招生-厦门大学医学院",
       "sourceUrl": "https://med.xmu.edu.cn/yjspy/sbszs.htm",
       "resolvedUrl": "https://med.xmu.edu.cn/yjspy/sbszs.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-05T08:40:19.122Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -341,7 +340,7 @@
       "title": "招生信息",
       "sourceUrl": "https://med.nju.edu.cn/zsxx/list.htm",
       "resolvedUrl": "https://med.nju.edu.cn/zsxx/list.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-31T07:35:57.767Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -351,8 +350,8 @@
       "title": "招生单位- 中国科学院大学招生信息网",
       "sourceUrl": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8020022027",
       "resolvedUrl": "https://admission.ucas.ac.cn/info/ZhaoshengDanweiDetail/9adf9e50-424b-44c8-b2dc-900ef9344373/8020022027",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
       "status": "unchanged"
     },
     "ustc-med": {
@@ -360,8 +359,8 @@
       "title": "中国科学技术大学-研究生招生在线",
       "sourceUrl": "https://yz.ustc.edu.cn/column/new/2/179?num=2",
       "resolvedUrl": "https://yz.ustc.edu.cn/column/new/2/179?num=2",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
-      "lastSuccessAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
+      "lastSuccessAt": "2027-01-02T07:24:59.465Z",
       "status": "unchanged"
     },
     "tju-med": {
@@ -369,7 +368,7 @@
       "title": "����ѧ�о���������",
       "sourceUrl": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm",
       "resolvedUrl": "https://yzb.tju.edu.cn/xwzx/tkbs_xw/202610/t20261008_324747.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-29T07:50:33.003Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -379,7 +378,7 @@
       "title": "博士生招生",
       "sourceUrl": "https://medical.nankai.edu.cn/6633/list.htm",
       "resolvedUrl": "https://medical.nankai.edu.cn/6633/list.htm",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-31T07:35:57.767Z",
       "status": "failed",
       "lastError": "fetch failed"
@@ -389,7 +388,7 @@
       "title": "兰州大学基础医学院",
       "sourceUrl": "https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2026/1111/340084.html",
       "resolvedUrl": "https://jchyxy.lzu.edu.cn/yanjiushengpeiyang/zhaoshengguanli/2026/1111/340084.html",
-      "lastCheckedAt": "2027-01-01T07:48:36.279Z",
+      "lastCheckedAt": "2027-01-02T07:24:59.465Z",
       "lastSuccessAt": "2026-12-05T08:40:19.122Z",
       "status": "failed",
       "lastError": "fetch failed"
